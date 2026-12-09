@@ -33,12 +33,10 @@ The local server prints a URL, normally `http://localhost:4173/`. There are no r
 | `src/main.js` | Part tabs, hash routing, collapsible menu, progress, CRISPR stepper and all interactive activities |
 | `src/styles.css` | 22px editorial visual system, large figures, collapsible header and responsive layout |
 | `assets/figures/` | Local images, video thumbnails and original SVG diagrams |
-| `assets/SOURCES.md` | Image credits, sequence data and video sources |
+| `docs/IMAGE_RECORDS.md` | Internal image-licensing record; not included in the published site |
 | `tools/make_figures.py` | Generator for the original SVG diagrams |
 | `dist/` | Production build for static hosting |
 
-## Credits
-
-Content is based on Andrew Allott's *Biology Study Guide* (3rd edition, Oxford University Press, 2023) and the IB Biology Guide (first assessment 2025). Image credits and licences are listed in [`assets/SOURCES.md`](assets/SOURCES.md) and beside the relevant figures. The original diagrams are released with the project; third-party images retain their stated licences.
+## Author
 
 Created by Ms. Joyce Ho.

@@ -213,23 +213,6 @@ export const quiz = [
   }
 ];
 
-export const videos = [
-  {
-    id: 'vl6Vlf2thvI',
-    level: 'SL',
-    title: 'Mutations (Updated)',
-    source: 'Amoeba Sisters',
-    note: 'The three gene-mutation types, and why mutation matters for variation.'
-  },
-  {
-    id: '6tw_JVz_IEc',
-    level: 'HL',
-    title: 'How CRISPR lets you edit DNA',
-    source: 'TED-Ed · Andrea M. Henle',
-    note: 'How guide RNA and Cas9 find a target, cut DNA, and make a precise edit.'
-  }
-];
-
 export const crisprSteps = [
   {
     n: '01',

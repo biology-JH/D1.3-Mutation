@@ -1,4 +1,4 @@
-import { glossary, flashcards, quiz, crisprSteps, somaticScenarios, videos } from './data.js';
+import { glossary, flashcards, quiz, crisprSteps, somaticScenarios } from './data.js';
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
@@ -656,7 +656,7 @@ $$('.video-card').forEach((card) => {
   const play = $('.video-play', card);
   play?.addEventListener('click', () => {
     const id = card.dataset.video;
-    const title = card.dataset.videoTitle || 'YouTube video';
+    const title = card.dataset.videoTitle || 'Lesson video';
     card.classList.add('is-playing');
     card.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="${esc(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>`;
   });
