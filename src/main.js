@@ -14,7 +14,7 @@ const partTabs = $$('.part-tab');
 const partPanels = $$('.part-panel');
 const partTabBar = $('.part-tabs');
 function activatePart(id, options = {}) {
-  const { scroll = true, updateHash = true } = options;
+  const { scroll = true, updateHash = true, offset } = options;
   partTabs.forEach((tab) => {
     const active = tab.dataset.tab === id;
     tab.classList.toggle('is-active', active);
@@ -28,19 +28,79 @@ function activatePart(id, options = {}) {
   });
   if (updateHash) history.replaceState(null, '', `#${id}`);
   if (scroll && partTabBar) {
-    const headerOffset = ($('.site-header')?.offsetHeight || 0) + 16;
+    const headerOffset = offset ?? (document.documentElement.classList.contains('header-collapsed')
+      ? 22
+      : ($('.site-header')?.offsetHeight || 0) + 16);
     window.scrollTo({ top: partTabBar.getBoundingClientRect().top + window.scrollY - headerOffset, behavior: 'smooth' });
   }
 }
 partTabs.forEach((tab) => tab.addEventListener('click', () => {
-  activatePart(tab.dataset.tab);
+  const inHeader = Boolean(tab.closest('.site-header'));
+  if (inHeader) closeHeader({ returnFocus: false });
+  activatePart(tab.dataset.tab, inHeader ? { offset: 22 } : {});
   $('#module-nav')?.classList.remove('is-open');
   $('#module-nav-toggle')?.setAttribute('aria-expanded', 'false');
 }));
-$$('[data-tab-jump]').forEach((trigger) => trigger.addEventListener('click', () => activatePart(trigger.dataset.tabJump)));
+$$('[data-tab-jump]').forEach((trigger) => trigger.addEventListener('click', () => {
+  const inHeader = Boolean(trigger.closest('.site-header'));
+  if (inHeader) closeHeader({ returnFocus: false });
+  activatePart(trigger.dataset.tabJump, inHeader ? { offset: 22 } : {});
+}));
 const hash = window.location.hash;
 const initialPart = hash.startsWith('#part-2') || ['#hl', '#module-8', '#module-9', '#module-10', '#plenary', '#quiz', '#videos', '#ethics'].some((prefix) => hash.startsWith(prefix)) ? 'part-2' : 'part-1';
 activatePart(initialPart, { scroll: false, updateHash: false });
+
+/* ---------- Collapsible lesson menu ---------- */
+const siteHeader = $('#site-header');
+const headerOpenButton = $('#header-open');
+const headerCloseButton = $('#header-close');
+const headerScrim = $('#header-scrim');
+function setHeader(open, { focus = true, returnFocus = false } = {}) {
+  document.documentElement.classList.toggle('header-collapsed', !open);
+  if (siteHeader) siteHeader.inert = !open;
+  headerOpenButton?.setAttribute('aria-expanded', String(open));
+  if (open && focus) headerCloseButton?.focus({ preventScroll: true });
+  if (!open && returnFocus) headerOpenButton?.focus({ preventScroll: true });
+}
+function openHeader() {
+  setHeader(true);
+  if (window.matchMedia('(max-width: 860px)').matches) {
+    $('#module-nav')?.classList.add('is-open');
+    $('#module-nav-toggle')?.setAttribute('aria-expanded', 'true');
+  }
+}
+function closeHeader(options = {}) {
+  setHeader(false, options);
+  $('#module-nav')?.classList.remove('is-open');
+  $('#module-nav-toggle')?.setAttribute('aria-expanded', 'false');
+  headerOpenButton?.classList.remove('is-hidden');
+}
+let lastHeaderScrollY = window.scrollY;
+function updateHeaderTrigger() {
+  const y = window.scrollY;
+  headerOpenButton?.classList.toggle('is-compact', y > 140);
+  if (y < 60) headerOpenButton?.classList.remove('is-hidden');
+  else if (y > lastHeaderScrollY + 8) headerOpenButton?.classList.add('is-hidden');
+  else if (y < lastHeaderScrollY - 8) headerOpenButton?.classList.remove('is-hidden');
+  lastHeaderScrollY = y;
+}
+headerOpenButton?.addEventListener('click', openHeader);
+headerCloseButton?.addEventListener('click', () => closeHeader({ returnFocus: true }));
+headerScrim?.addEventListener('click', () => closeHeader({ returnFocus: true }));
+$('.brand')?.addEventListener('click', () => closeHeader({ returnFocus: false }));
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && !document.documentElement.classList.contains('header-collapsed')) {
+    closeHeader({ returnFocus: true });
+  }
+});
+document.addEventListener('click', (event) => {
+  if (document.documentElement.classList.contains('header-collapsed')) return;
+  if (siteHeader?.contains(event.target) || headerOpenButton?.contains(event.target)) return;
+  closeHeader({ returnFocus: false });
+});
+window.addEventListener('scroll', updateHeaderTrigger, { passive: true });
+setHeader(false, { focus: false });
+updateHeaderTrigger();
 
 /* ---------- Theme ---------- */
 const themeToggle = $('#theme-toggle');
@@ -514,38 +574,47 @@ if (somaticHost) {
 }
 
 /* ---------- CRISPR stepper ---------- */
-const crisprSvg = $('#crispr-svg');
+const crisprVisual = $('#crispr-visual');
 const crisprStage = $('#crispr-stage');
 const crisprText = $('#crispr-text');
 const crisprCount = $('#crispr-count');
+const crisprVisualTag = $('#crispr-visual-tag');
+const crisprProgressFill = $('#crispr-progress-fill');
+const crisprPlay = $('#crispr-play');
+const crisprPlayLabel = crisprPlay ? $('.crispr-play-label', crisprPlay) : null;
+const crisprPlayIcon = crisprPlay ? $('.crispr-play-icon', crisprPlay) : null;
 const crisprPrev = $('#crispr-prev');
 const crisprNext = $('#crispr-next');
 const crisprStepButtons = $$('.crispr-step');
 let crisprIndex = 0;
-const focusMap = {
-  load: ['cas9', 'grna'],
-  search: ['cas9', 'dna'],
-  target: ['target', 'grna'],
-  nick: ['nick', 'cas9'],
-  primer: ['grna', 'dna'],
-  extend: ['rt', 'grna'],
-  flap: ['flap', 'dna'],
-  repair: ['repair', 'dna']
-};
+let crisprTimer = null;
+function setCrisprPlayState(playing, finished = false) {
+  if (crisprPlay) {
+    crisprPlay.setAttribute('aria-pressed', String(playing));
+    if (crisprPlayLabel) crisprPlayLabel.textContent = playing ? 'Pause' : (finished ? 'Replay' : 'Play all');
+    if (crisprPlayIcon) crisprPlayIcon.textContent = playing ? '❚❚' : '▶';
+  }
+}
+function stopCrisprPlay(finished = false) {
+  if (crisprTimer) window.clearInterval(crisprTimer);
+  crisprTimer = null;
+  setCrisprPlayState(false, finished);
+}
 function renderCrisprStep(index) {
   crisprIndex = Math.max(0, Math.min(crisprSteps.length - 1, index));
   const step = crisprSteps[crisprIndex];
   if (crisprStage) crisprStage.textContent = step.title;
   if (crisprText) crisprText.textContent = step.text;
   if (crisprCount) crisprCount.textContent = `${step.n} / 08`;
+  if (crisprVisualTag) crisprVisualTag.textContent = step.short;
+  if (crisprVisual) crisprVisual.dataset.stage = String(crisprIndex);
+  if (crisprProgressFill) crisprProgressFill.style.width = `${((crisprIndex + 1) / crisprSteps.length) * 100}%`;
   crisprStepButtons.forEach((button, i) => {
     const active = i === crisprIndex;
     button.classList.toggle('is-active', active);
+    button.classList.toggle('is-complete', i < crisprIndex);
     button.setAttribute('aria-selected', String(active));
-  });
-  const focus = focusMap[step.focus] || [];
-  $$('.crispr-part', crisprSvg).forEach((part) => {
-    part.classList.toggle('is-focus', focus.includes(part.id));
+    button.tabIndex = active ? 0 : -1;
   });
   if (crisprPrev) crisprPrev.disabled = crisprIndex === 0;
   if (crisprNext) {
@@ -553,9 +622,33 @@ function renderCrisprStep(index) {
     crisprNext.textContent = crisprIndex === crisprSteps.length - 1 ? 'Cycle complete' : 'Next stage →';
   }
 }
-crisprStepButtons.forEach((button, index) => button.addEventListener('click', () => renderCrisprStep(index)));
-crisprPrev?.addEventListener('click', () => renderCrisprStep(crisprIndex - 1));
-crisprNext?.addEventListener('click', () => renderCrisprStep(crisprIndex + 1));
+crisprStepButtons.forEach((button, index) => button.addEventListener('click', () => {
+  stopCrisprPlay();
+  renderCrisprStep(index);
+}));
+crisprPrev?.addEventListener('click', () => {
+  stopCrisprPlay();
+  renderCrisprStep(crisprIndex - 1);
+});
+crisprNext?.addEventListener('click', () => {
+  stopCrisprPlay();
+  renderCrisprStep(crisprIndex + 1);
+});
+crisprPlay?.addEventListener('click', () => {
+  if (crisprTimer) {
+    stopCrisprPlay();
+    return;
+  }
+  if (crisprIndex === crisprSteps.length - 1) renderCrisprStep(0);
+  setCrisprPlayState(true);
+  crisprTimer = window.setInterval(() => {
+    if (crisprIndex >= crisprSteps.length - 1) {
+      stopCrisprPlay(true);
+      return;
+    }
+    renderCrisprStep(crisprIndex + 1);
+  }, 2600);
+});
 renderCrisprStep(0);
 
 /* ---------- Videos ---------- */

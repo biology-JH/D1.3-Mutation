@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="header-collapsed">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,7 +14,14 @@
 <body>
   <a class="skip-link" href="#main">Skip to lesson</a>
 
-  <header class="site-header">
+  <button id="header-open" class="header-open" type="button" aria-controls="site-header" aria-expanded="false" aria-label="Open lesson menu" title="Open lesson menu">
+    <img src="/assets/helix-mark.svg" alt="" width="28" height="28">
+    <span class="header-open-label">Lesson menu</span>
+    <span class="header-open-glyph" aria-hidden="true">☰</span>
+  </button>
+  <div id="header-scrim" class="header-scrim" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header" inert>
     <div class="header-top">
       <a class="brand" href="#top" aria-label="BioAtlas D1.3 home">
         <img src="/assets/helix-mark.svg" alt="" width="64" height="64">
@@ -25,6 +32,7 @@
         <button id="module-nav-toggle" class="module-nav-toggle" type="button" aria-controls="module-nav" aria-expanded="false" aria-label="Show lesson parts">
           <span class="module-nav-toggle-label">Parts</span><span class="module-nav-toggle-icon" aria-hidden="true">⌄</span>
         </button>
+        <button id="header-close" class="header-close" type="button" aria-label="Hide lesson menu"><span aria-hidden="true">×</span></button>
       </div>
     </div>
     <nav id="module-nav" class="module-nav" aria-label="Lesson parts">
@@ -76,7 +84,7 @@
         <div>
           <p class="section-kicker">PART 1 · STANDARD LEVEL</p>
           <h2>From one base to a changed protein.</h2>
-          <p>Seven short modules: what a mutation is, what it does, and how it is inherited.</p>
+          <p>Seven SL modules — D1.3.1 to D1.3.7 — plus the NOS issue on commercial genetic tests.</p>
         </div>
         <div class="part-meta"><span class="level-badge sl">SL</span><strong>D1.3.1–D1.3.7</strong></div>
       </div>
@@ -125,7 +133,8 @@
               <div class="type-card"><span>02</span><h3>Insertion</h3><p>One or more bases are added.</p><code>GAG → GATG</code></div>
               <div class="type-card"><span>03</span><h3>Deletion</h3><p>One or more bases are removed.</p><code>GAG → GG</code></div>
             </div>
-            <p class="micro-note">Only changes to the base sequence are replicated and inherited.</p>
+            <p class="context-copy"><strong>At the molecular level,</strong> the DNA backbone stays the same; the message changes because the order of A, T, C and G changes. A substitution swaps one base pair; an insertion adds one or more bases; a deletion removes them. The chromosome can remain intact while the gene’s instructions change.</p>
+            <p class="micro-note"><strong>Exam trap:</strong> a change in gene expression caused by the environment is not a mutation unless the DNA base sequence changes. Only DNA changes are replicated and inherited.</p>
           </div>
           <figure class="module-figure">
             <img src="/assets/figures/point-mutations.png" width="1216" height="917" loading="lazy" decoding="async" alt="Diagram showing DNA, mRNA and protein changes caused by base substitutions">
@@ -150,7 +159,8 @@
                 <div class="sub-card missense"><span>Missense</span><strong>GAG → GTG</strong><p>Glu → Val. This causes sickle cell anaemia.</p></div>
                 <div class="sub-card nonsense"><span>Nonsense</span><strong>CAG → TAG</strong><p>A stop codon. The protein is truncated.</p></div>
               </div>
-              <p class="micro-note">A SNP is a single-base variant present in at least 1% of a population. It may be neutral, harmful or helpful.</p>
+              <p class="context-copy"><strong>Degeneracy is the buffer.</strong> Most amino acids have more than one codon, so a substitution can leave the amino acid unchanged (silent). A missense change swaps one amino acid; a nonsense change creates a premature stop codon, so translation ends early. In β-globin, GAG → GTG replaces glutamate with valine. Deoxygenated haemoglobin then polymerises and distorts red blood cells.</p>
+              <p class="micro-note"><strong>SNP or not?</strong> A single-base substitution is a SNP only when the variant reaches at least 1% of a population. Substitutions in non-coding DNA are usually neutral because they do not change a codon.</p>
             </div>
           </div>
         </div>
@@ -177,6 +187,8 @@
               <p id="frame-note" class="micro-note">No bases inserted or deleted. The reading frame is unchanged.</p>
             </div>
           </div>
+          <p class="context-copy"><strong>Why frameshifts are severe:</strong> every codon after the insertion or deletion is read in the wrong groups. The new polypeptide may have a different amino acid sequence and often meets a premature stop codon. Major insertions or deletions can remove whole codons or protein domains, so the polypeptide is likely to stop functioning.</p>
+          <p class="micro-note"><strong>In-frame does not always mean harmless.</strong> Adding or removing whole codons keeps the reading frame, but the extra or missing amino acids can still change protein structure and function.</p>
         </div>
       </section>
 
@@ -185,12 +197,13 @@
           <div class="module-copy">
             <div class="module-head"><span class="module-number">04</span><span class="level-badge sl">SL</span><span class="module-id">D1.3.4</span></div>
             <h2 id="m4-title" class="module-title">Mutagens raise the rate.</h2>
-            <p class="module-intro">A mutagen increases the mutation rate above the natural background by damaging DNA or changing bases.</p>
+            <p class="module-intro">Mutations can arise from errors in DNA replication or repair, or from mutagens that increase the mutation rate above the natural background.</p>
+            <p class="context-copy"><strong>Two routes to a mutation.</strong> DNA polymerase occasionally inserts the wrong base during replication, and repair enzymes can miss damage. Mutagens increase the chance of mutation by chemically changing bases or breaking DNA.</p>
             <div class="mutagen-grid">
-              <div class="mutagen-card"><span>CHEMICAL</span><h3>Benzene, tobacco smoke</h3><p>Change bases or interfere with DNA replication.</p></div>
-              <div class="mutagen-card"><span>RADIATION</span><h3>UV, X-rays, gamma</h3><p>UV forms thymine dimers; high-energy radiation can break DNA strands.</p></div>
+              <div class="mutagen-card"><span>CHEMICAL</span><h3>Nitrosamines, mustard gas, benzene</h3><p>Change bases or interfere with DNA replication. Tobacco smoke contains nitrosamines.</p></div>
+              <div class="mutagen-card"><span>RADIATION</span><h3>UV, X-rays, beta, gamma</h3><p>UV forms thymine dimers; high-energy radiation can break DNA strands or change bases.</p></div>
             </div>
-            <p class="micro-note">Ozone absorbs most UVB and UVC. The UV that reaches DNA at the surface is mainly UVB.</p>
+            <p class="micro-note"><strong>Not all UV is equal.</strong> Ozone absorbs most UVB and UVC. UVB that reaches the surface is the main sunlight mutagen; it forms thymine dimers.</p>
           </div>
           <figure class="module-figure">
             <img src="/assets/figures/uv-dimer.svg" width="1000" height="560" loading="lazy" decoding="async" alt="Before and after diagram of UV-induced thymine dimer formation">
@@ -215,6 +228,8 @@
               <h2 id="m5-title" class="module-title">Random. Not directed.</h2>
               <p class="module-intro">Mutations occur at random positions and are not directed toward a need. The cell does not “try” to make a useful mutation.</p>
               <p class="callout"><strong>Replica plating shows selection, not directed mutation.</strong> Resistant colonies were already present before the antibiotic was applied; the antibiotic simply revealed them.</p>
+              <p class="context-copy"><strong>Random does not mean uniform.</strong> Mutations can occur anywhere in the genome, but some bases are more likely to change than others. C↔T and A↔G substitutions are more common because the bases are chemically similar. Mutation rate also varies with the adjacent bases, the position in the genome and whether the sequence is coding or non-coding.</p>
+              <p class="micro-note"><strong>No directed mutation.</strong> No natural mechanism is known that lets an organism “choose” a useful mutation. The environment selects variants that already exist; it does not create them on demand.</p>
             </div>
           </div>
         </div>
@@ -228,10 +243,12 @@
             <article class="lineage-card germ"><h3>Germline</h3><p>Gametes or germ cells. The mutation can be inherited and will be in every cell of the zygote.</p><ul><li>Egg and sperm</li><li>Passed to offspring</li><li>Affects the next generation</li></ul></article>
             <article class="lineage-card somatic"><h3>Somatic</h3><p>Body cells. The mutation affects only that cell’s mitotic descendants and is not inherited.</p><ul><li>Skin, lung, blood cells</li><li>Not passed to offspring</li><li>Can contribute to cancer</li></ul></article>
           </div>
+          <p class="context-copy"><strong>Why the cell lineage matters.</strong> A germline mutation is present in a gamete, so the zygote and every cell derived from it by mitosis will carry the mutation. A somatic mutation stays in that cell’s mitotic descendants. This is why germline editing affects future generations, while somatic gene therapy affects only the patient.</p>
           <div class="cancer-feature">
             <img src="/assets/figures/cancer-dna.jpg" width="1920" height="1440" loading="lazy" decoding="async" alt="Fluorescence microscopy of DNA in oral cancer cells">
             <div><p class="section-kicker">WHY CANCER HAPPENS</p><h3>Several mutations, one cell lineage.</h3><p>Cancer usually requires several mutations in cell-cycle control genes in the same cell lineage. Most somatic mutations do not cause cancer — and none are inherited.</p><p class="image-credit">Image: Korinna · CC BY 4.0 · Wikimedia Commons</p></div>
           </div>
+          <p class="micro-note"><strong>Cancer is not one mutation.</strong> A cell usually needs several mutations in genes that control the cell cycle before it divides uncontrollably. Benign tumours stay contained; malignant tumours invade and spread.</p>
           <div class="somatic-card">
             <div class="somatic-card-head"><h3>Sort the mutation</h3><p>Choose germline or somatic.</p></div>
             <div id="somatic-list" class="somatic-list"></div>
@@ -246,9 +263,28 @@
             <div class="module-head"><span class="module-number">07</span><span class="level-badge sl">SL</span><span class="module-id">D1.3.7</span></div>
             <h2 id="m7-title" class="module-title">Mutation is the source. Selection is the filter.</h2>
             <p class="module-intro">Mutation creates new alleles. Meiosis and recombination shuffle them. Most mutations are harmful or neutral; a few help when the environment changes. Selection filters that variation — it does not create it.</p>
+            <div class="variation-contrast">
+              <div><span>FOR THE INDIVIDUAL</span><p>Most mutations are harmful or neutral. A few are beneficial when the environment changes.</p></div>
+              <div><span>FOR THE SPECIES</span><p>Mutation is the original source of new alleles. Without it, natural selection would have no variation to act on.</p></div>
+            </div>
           </div>
           <div class="flow" aria-label="Mutation leads to a new allele, then variation, then selection">
             <div>Mutation</div><span>→</span><div>New allele</div><span>→</span><div>Variation</div><span>→</span><div>Selection</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section nos-section nos-sl" id="nos-tests" aria-labelledby="nos-tests-title">
+        <div class="section-inner">
+          <div class="nos-card">
+            <div class="nos-head"><span class="level-badge nos">NOS</span><h2 id="nos-tests-title">A test result is not a diagnosis.</h2></div>
+            <p class="nos-lede">Commercial genetic tests can estimate future health or disease risk. The same result can reassure one person and cause severe anxiety in another.</p>
+            <div class="ethics-grid">
+              <div><span>01</span><h3>Uncertainty</h3><p>Many variants have uncertain significance. A risk estimate is not a certainty.</p></div>
+              <div><span>02</span><h3>Interpretation</h3><p>Results need expert explanation; without it, people may misunderstand risk or overreact.</p></div>
+              <div><span>03</span><h3>Consequences</h3><p>Insurance, employment and family relationships can be affected. Privacy and consent matter.</p></div>
+            </div>
+            <p class="micro-note">This is the NOS issue attached to D1.3.7: scientific knowledge has social impact, and expert interpretation is part of responsible use.</p>
           </div>
         </div>
       </section>
@@ -273,7 +309,7 @@
         <div>
           <p class="section-kicker">PART 2 · HIGHER LEVEL ONLY</p>
           <h2>Remove it. Rewrite it. Read it.</h2>
-          <p>Three extension ideas — knockout, CRISPR-Cas9 and conserved sequences — then the plenary.</p>
+          <p>Three HL modules — D1.3.8 to D1.3.10 — plus the NOS issue on CRISPR regulation, then the plenary.</p>
         </div>
         <div class="part-meta"><span class="level-badge hl">HL</span><strong>D1.3.8–D1.3.10</strong></div>
       </div>
@@ -290,7 +326,8 @@
               <li><span>03</span><div><strong>Infer</strong><p>Use the phenotype difference to suggest the gene’s normal function.</p></div></li>
             </ol>
             <p class="callout"><strong>Leptin knockout mice become obese.</strong> This suggests leptin normally regulates fat deposition or energy metabolism.</p>
-            <p class="micro-note">Limits: other genes may compensate; the phenotype may not be caused by the knockout alone.</p>
+            <p class="context-copy"><strong>A living library.</strong> Researchers have produced several thousand strains of knockout mice and maintain them as a library for research. Knockout collections also exist for other model organisms, so a gene’s function can be tested in more than one system.</p>
+            <p class="micro-note"><strong>Interpret with care:</strong> other genes may compensate for the lost gene, and the knockout may affect development indirectly. A phenotype difference suggests a function; it does not prove the mechanism on its own.</p>
           </div>
           <figure class="module-figure">
             <img src="/assets/figures/leptin-mouse.jpg" width="640" height="435" loading="lazy" decoding="async" alt="An obese leptin knockout mouse beside a normal wild-type mouse">
@@ -302,75 +339,100 @@
       <section class="module-section hl-section" id="module-9" aria-labelledby="m9-title">
         <div class="section-inner">
           <div class="crispr-feature">
-            <img src="/assets/figures/crispr-hi.jpg" width="1920" height="1587" loading="lazy" decoding="async" alt="Ribbon model of Cas9 bound to guide RNA and target DNA">
+            <img src="/assets/figures/crispr-hi.jpg" width="1600" height="1168" loading="lazy" decoding="async" alt="Ribbon model of Cas9 bound to guide RNA and target DNA">
             <div>
               <div class="module-head"><span class="module-number">09</span><span class="level-badge hl">HL</span><span class="module-id">D1.3.9</span></div>
               <h2 id="m9-title" class="module-title">CRISPR-Cas9: a guide, a cut, a precise edit.</h2>
-              <p class="module-intro">A guide RNA binds Cas9 and base-pairs with the target DNA. Modified Cas9 nicks one strand; reverse transcriptase writes the new sequence.</p>
-              <p class="micro-note">The gRNA spacer is complementary to the target. Cas9 is the nuclease; the guide provides specificity.</p>
+              <p class="module-intro">CRISPR-Cas9 is a two-part editing system: the guide RNA provides specificity, and Cas9 provides the cut. In the modified system shown here, Cas9 nicks one strand and reverse transcriptase writes the new sequence.</p>
+              <div class="crispr-chips" aria-label="CRISPR components"><span>guide RNA</span><span>Cas9 nickase</span><span>reverse transcriptase</span></div>
               <p class="image-credit">Ribbon model: Elena I Leonova · CC BY 4.0 · Wikimedia Commons</p>
             </div>
           </div>
-          <div class="crispr-stepper">
+          <div class="crispr-context">
+            <article class="crispr-note">
+              <span class="section-kicker">GUIDE DESIGN</span>
+              <h3>Spacer + repeat</h3>
+              <p>The spacer is a 17–20 base sequence at the 5′ end of the gRNA, complementary to the target. The repeat region creates the shape that binds Cas9. Prime editing also adds a template sequence and a primer binding site.</p>
+              <ul class="crispr-parts">
+                <li><span>Spacer</span><strong>finds the target</strong></li>
+                <li><span>Repeat</span><strong>binds Cas9</strong></li>
+                <li><span>Template</span><strong>writes the edit</strong></li>
+              </ul>
+            </article>
+            <article class="crispr-case">
+              <img src="/assets/figures/tomatoes.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="Ripe red tomatoes">
+              <div>
+                <span class="section-kicker">SUCCESSFUL USE</span>
+                <h3>Sicilian Rouge High GABA tomato</h3>
+                <p>The first CRISPR-edited crop sold for human consumption. Editing inactivated glutamate decarboxylase, so GABA accumulates instead of being converted to glutamate. The ripe fruit contains four to five times more GABA.</p>
+                <p class="image-credit">Tomatoes (illustrative). Image: Amtsga · CC0 · Wikimedia Commons.</p>
+              </div>
+            </article>
+          </div>
+          <div class="crispr-stepper" id="crispr-stepper">
+            <div class="crispr-topline">
+              <div><span class="crispr-kicker">MOLECULAR MECHANISM</span><strong>Prime editing, step by step</strong></div>
+              <button id="crispr-play" class="crispr-play" type="button" aria-pressed="false"><span class="crispr-play-icon" aria-hidden="true">▶</span><span class="crispr-play-label">Play all</span></button>
+            </div>
+            <div class="crispr-progress" aria-hidden="true"><span id="crispr-progress-fill"></span></div>
             <div class="crispr-steps" role="tablist" aria-label="CRISPR-Cas9 editing stages">
-              <button type="button" class="crispr-step is-active" data-crispr-step="0" role="tab" aria-selected="true"><span>01</span>Load</button>
-              <button type="button" class="crispr-step" data-crispr-step="1" role="tab" aria-selected="false"><span>02</span>Search</button>
-              <button type="button" class="crispr-step" data-crispr-step="2" role="tab" aria-selected="false"><span>03</span>Recognise</button>
-              <button type="button" class="crispr-step" data-crispr-step="3" role="tab" aria-selected="false"><span>04</span>Nick</button>
-              <button type="button" class="crispr-step" data-crispr-step="4" role="tab" aria-selected="false"><span>05</span>Prime</button>
-              <button type="button" class="crispr-step" data-crispr-step="5" role="tab" aria-selected="false"><span>06</span>Extend</button>
-              <button type="button" class="crispr-step" data-crispr-step="6" role="tab" aria-selected="false"><span>07</span>Displace</button>
-              <button type="button" class="crispr-step" data-crispr-step="7" role="tab" aria-selected="false"><span>08</span>Repair</button>
+              <button type="button" class="crispr-step is-active" data-crispr-step="0" role="tab" aria-selected="true" aria-controls="crispr-visual"><span class="crispr-step-num">01</span><span class="crispr-step-name">Load</span></button>
+              <button type="button" class="crispr-step" data-crispr-step="1" role="tab" aria-selected="false" aria-controls="crispr-visual"><span class="crispr-step-num">02</span><span class="crispr-step-name">Search</span></button>
+              <button type="button" class="crispr-step" data-crispr-step="2" role="tab" aria-selected="false" aria-controls="crispr-visual"><span class="crispr-step-num">03</span><span class="crispr-step-name">Recognise</span></button>
+              <button type="button" class="crispr-step" data-crispr-step="3" role="tab" aria-selected="false" aria-controls="crispr-visual"><span class="crispr-step-num">04</span><span class="crispr-step-name">Nick</span></button>
+              <button type="button" class="crispr-step" data-crispr-step="4" role="tab" aria-selected="false" aria-controls="crispr-visual"><span class="crispr-step-num">05</span><span class="crispr-step-name">Prime</span></button>
+              <button type="button" class="crispr-step" data-crispr-step="5" role="tab" aria-selected="false" aria-controls="crispr-visual"><span class="crispr-step-num">06</span><span class="crispr-step-name">Extend</span></button>
+              <button type="button" class="crispr-step" data-crispr-step="6" role="tab" aria-selected="false" aria-controls="crispr-visual"><span class="crispr-step-num">07</span><span class="crispr-step-name">Displace</span></button>
+              <button type="button" class="crispr-step" data-crispr-step="7" role="tab" aria-selected="false" aria-controls="crispr-visual"><span class="crispr-step-num">08</span><span class="crispr-step-name">Repair</span></button>
             </div>
             <div class="crispr-layout">
-              <div class="crispr-visual">
-                <svg id="crispr-svg" class="crispr-svg" viewBox="0 0 680 400" role="img" aria-label="Schematic of Cas9, guide RNA and a DNA double helix during gene editing">
+              <div class="crispr-visual" id="crispr-visual" data-stage="0">
+                <svg id="crispr-svg" class="crispr-svg" viewBox="0 0 760 460" role="img" aria-label="Animated schematic of CRISPR prime editing: guide RNA, Cas9 nickase and reverse transcriptase acting on a DNA target">
                   <defs>
-                    <linearGradient id="cas9Gradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6ec4a0"/><stop offset="1" stop-color="#1d6b53"/></linearGradient>
+                    <linearGradient id="cas9Gradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#83d6b2"/><stop offset="1" stop-color="#1d6b53"/></linearGradient>
                     <linearGradient id="dnaGradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a6e3c2"/><stop offset="1" stop-color="#e4f39b"/></linearGradient>
+                    <linearGradient id="newDnaGradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3a58e"/><stop offset="1" stop-color="#e4f39b"/></linearGradient>
+                    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="rgba(255,255,255,.07)"/></pattern>
+                    <mask id="topStrandMask" maskUnits="userSpaceOnUse" x="0" y="0" width="760" height="460"><rect width="760" height="460" fill="white"/><rect id="strand-hole" x="344" y="292" width="144" height="16" fill="black"/></mask>
                   </defs>
-                  <g id="dna" class="crispr-part">
-                    <path class="dna-line" d="M36 270 C 120 236, 190 304, 270 270 S 420 236, 500 270 S 600 304, 648 270"/>
-                    <path class="dna-line" d="M36 318 C 120 284, 190 352, 270 318 S 420 284, 500 318 S 600 352, 648 318"/>
-                    <g class="base-rungs"><path d="M120 259v50M160 254v54M200 255v54M240 262v48M280 267v50M320 267v50M360 264v52M400 260v54M440 260v54M480 265v50M520 269v50M560 273v50"/></g>
-                    <g id="target" class="crispr-part target-box"><rect x="300" y="244" width="118" height="104" rx="12"/><text x="359" y="372">target sequence</text></g>
+                  <rect width="760" height="460" fill="url(#dotGrid)"/>
+                  <text class="svg-kicker" x="36" y="44">PRIME EDITING · TARGET SITE</text>
+                  <text class="svg-coord" x="724" y="44" text-anchor="end">5′ → 3′</text>
+                  <g class="dna">
+                    <path class="dna-line" d="M40 300 H720" mask="url(#topStrandMask)"/>
+                    <path class="dna-line dna-line-bottom" d="M40 352 H720"/>
+                    <g class="base-rungs"><path d="M70 302v48M100 302v48M130 302v48M160 302v48M190 302v48M220 302v48M250 302v48M280 302v48M310 302v48M340 302v48M370 302v48M400 302v48M430 302v48M460 302v48M490 302v48M520 302v48M550 302v48M580 302v48M610 302v48M640 302v48M670 302v48M700 302v48"/></g>
+                    <text class="strand-label" x="40" y="286">5′</text>
+                    <text class="strand-label" x="708" y="286">3′</text>
+                    <text class="strand-label" x="40" y="374">3′</text>
+                    <text class="strand-label" x="708" y="374">5′</text>
+                    <path class="strand-open" d="M344 300 Q 372 282 402 300"/>
+                    <path class="strand-open" d="M430 300 Q 458 282 486 300"/>
+                    <g class="target-box"><rect x="330" y="270" width="160" height="112" rx="14"/><text x="410" y="406">target sequence</text></g>
+                    <g class="nick"><circle class="nick-flash" cx="430" cy="300" r="22"/><path class="nick-mark" d="M420 290l20 20M440 290l-20 20"/><text class="nick-label" x="456" y="286">nick</text></g>
+                    <g class="primer-site"><rect x="418" y="282" width="26" height="10" rx="4"/><text x="452" y="292">primer</text></g>
+                    <path class="new-strand" d="M430 326 H500" pathLength="1"/>
+                    <g class="flap"><path class="flap-line" d="M430 300 C 448 260, 480 248, 500 272"/><text class="flap-label" x="508" y="258">displaced flap</text></g>
+                    <g class="repair-check"><circle cx="566" cy="226" r="22"/><path d="M556 226l7 7 14-16"/></g>
+                    <line class="scan-beam" x1="410" y1="252" x2="410" y2="392"/>
                   </g>
-                  <g id="cas9" class="crispr-part">
-                    <path class="cas9-body" d="M224 82c-34 0-62 24-62 56 0 24 14 42 36 52l14 26c6 12 22 14 32 6l20-18h56l22 20c11 10 28 5 32-9l10-30c14-12 22-29 22-47 0-32-28-56-62-56z"/>
-                    <text class="cas9-label" x="290" y="150">Cas9</text>
-                    <text class="cas9-sub" x="290" y="172">endonuclease</text>
-                  </g>
-                  <g id="grna" class="crispr-part">
-                    <path class="grna-line" d="M424 94c-22 0-38 15-38 34 0 12 7 22 18 28v18c0 12 9 21 21 21h8c12 0 21-9 21-21v-14c11-6 18-17 18-29 0-20-17-37-38-37z"/>
-                    <path class="grna-line" d="M414 184v56c0 20-14 34-34 34h-26"/>
-                    <text class="grna-label" x="458" y="112">gRNA</text>
-                    <text class="grna-sub" x="458" y="134">spacer + repeat</text>
-                  </g>
-                  <g id="rt" class="crispr-part">
-                    <circle class="rt-circle" cx="220" cy="238" r="30"/>
-                    <text class="rt-label" x="220" y="234">RT</text>
-                    <text class="rt-sub" x="220" y="251">reverse</text>
-                    <text class="rt-sub" x="220" y="264">transcriptase</text>
-                  </g>
-                  <g id="nick" class="crispr-part">
-                    <path class="nick-mark" d="M344 254l18-18M362 254l-18-18"/>
-                    <text class="nick-label" x="404" y="238">nick</text>
-                  </g>
-                  <g id="flap" class="crispr-part">
-                    <path class="flap-line" d="M386 306c24 0 34 22 58 22 16 0 28-8 34-18"/>
-                    <text class="flap-label" x="470" y="344">displaced flap</text>
-                  </g>
-                  <g id="repair" class="crispr-part">
-                    <path class="repair-mark" d="M520 190l10 10 22-24"/>
-                    <text class="repair-label" x="530" y="230">repair</text>
+                  <g class="cas9-move">
+                    <path class="cas9-body" d="M350 72 C322 72 300 92 300 120 V146 C300 172 314 192 338 202 L350 228 C356 240 372 242 382 232 L396 218 H444 L458 232 C468 242 484 240 490 228 L502 202 C526 192 540 172 540 146 V120 C540 92 518 72 490 72 Z"/>
+                    <path class="cas9-inner" d="M368 116 C388 98 420 94 448 102 C476 110 492 130 490 152 C488 176 468 190 444 194 H402 C376 188 358 168 360 146 C361 134 363 124 368 116 Z"/>
+                    <text class="cas9-label" x="425" y="146">Cas9</text>
+                    <text class="cas9-sub" x="425" y="170">nickase</text>
+                    <g class="grna"><path class="grna-line" d="M470 108 C 506 120 514 150 496 172 C 480 192 452 190 444 212 L430 260 V300"/><path class="grna-spacer" d="M430 262 V300"/><text class="grna-label" x="520" y="116">gRNA</text><text class="grna-sub" x="520" y="138">spacer + repeat</text></g>
+                    <g class="rt"><circle class="rt-circle" cx="320" cy="205" r="30"/><text class="rt-label" x="320" y="201">RT</text><text class="rt-sub" x="320" y="217">reverse</text><text class="rt-sub" x="320" y="229">transcriptase</text></g>
                   </g>
                 </svg>
+                <div class="crispr-visual-caption"><span id="crispr-visual-tag">gRNA binds Cas9</span><span>guide + nuclease</span></div>
               </div>
-              <div class="crispr-panel">
+              <div class="crispr-panel" aria-live="polite">
                 <span id="crispr-count" class="crispr-count">01 / 08</span>
                 <h4 id="crispr-stage">Load the guide</h4>
-                <p id="crispr-text">A guide RNA binds Cas9. Its spacer is complementary to the target DNA.</p>
-                <div class="crispr-nav"><button id="crispr-prev" class="btn btn-ghost" type="button">← Previous</button><button id="crispr-next" class="btn btn-primary" type="button">Next stage →</button></div>
+                <p id="crispr-text">A guide RNA binds Cas9. Its 5′ spacer is complementary to the target DNA.</p>
+                <div class="crispr-nav"><button id="crispr-prev" class="btn btn-ghost" type="button" disabled>← Previous</button><button id="crispr-next" class="btn btn-primary" type="button">Next stage →</button></div>
               </div>
             </div>
           </div>
@@ -382,6 +444,7 @@
           <div class="module-head standalone"><span class="module-number">10</span><span class="level-badge hl">HL</span><span class="module-id">D1.3.10</span></div>
           <h2 id="m10-title" class="module-title">What evolution refuses to change.</h2>
           <p class="section-lede">Some sequences stay nearly identical across species or over millions of years. That pattern is a clue about function.</p>
+          <p class="context-copy"><strong>Two kinds of conservation.</strong> A conserved sequence is identical or similar across a species or a group of species. A highly conserved sequence stays identical or similar over long periods of evolution, often across a wide range of species.</p>
           <div class="conservation-grid">
             <figure class="module-figure">
               <img src="/assets/figures/nucleosome.png" width="1024" height="610" loading="lazy" decoding="async" alt="Diagram of DNA wrapped around histone proteins to form a nucleosome">
@@ -393,11 +456,11 @@
             </figure>
           </div>
           <div class="hypothesis-grid">
-            <div><span>HYPOTHESIS 01</span><h3>Strong purifying selection</h3><p>Mutations that change the sequence are harmful, so they are removed from the population.</p></div>
-            <div><span>HYPOTHESIS 02</span><h3>A lower mutation rate</h3><p>The sequence itself is mutated less often, so changes accumulate more slowly.</p></div>
-            <div><span>EXAMPLE</span><h3>PP13 · 35 bases</h3><p>The 35-base PP13 sequence is almost identical in humans and rhesus monkeys, whose ancestors diverged about 25 million years ago.</p></div>
+            <div><span>HYPOTHESIS 01</span><h3>Functional constraint</h3><p>Mutations that change the sequence are harmful because they disrupt an important function, so selection removes them.</p></div>
+            <div><span>HYPOTHESIS 02</span><h3>A slower mutation rate</h3><p>The sequence itself is mutated less often, so changes accumulate more slowly.</p></div>
+            <div><span>EXAMPLE</span><h3>PP13 · exon 9</h3><p>Human and chimp are identical across this PP13 window; rhesus differs at two positions. Their ancestors diverged about 25 million years ago.</p></div>
           </div>
-          <p class="micro-note">Conservation is evidence, not proof. It suggests a functional constraint, but a lower mutation rate is an alternative explanation.</p>
+          <p class="micro-note">Conservation is evidence, not proof. It suggests a functional constraint, but a lower mutation rate is an alternative explanation. Some conserved sequences are non-coding, and their functions are still largely unknown.</p>
         </div>
       </section>
 
@@ -409,7 +472,9 @@
               <div><span>01</span><h3>Safety</h3><p>Off-target edits could damage other genes; long-term effects are uncertain.</p></div>
               <div><span>02</span><h3>Consent</h3><p>Future generations cannot consent to an edited germline.</p></div>
               <div><span>03</span><h3>Equity</h3><p>Costly edits could widen inequalities in health.</p></div>
+              <div><span>04</span><h3>Slippery slope</h3><p>If editing is allowed to treat disease, will it also be used for enhancement?</p></div>
             </div>
+            <p class="nos-lede">Germline editing changes every cell of the future person and is inherited; somatic editing affects only the patient. Countries have different laws. Because an edited gene can cross borders, scientists and governments are trying to harmonise regulation.</p>
             <p class="micro-note">Commercial genetic tests raise similar questions: privacy, false reassurance, uncertain variants and insurance.</p>
           </div>
         </div>
@@ -464,7 +529,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand"><img src="/assets/helix-mark.svg" alt="" width="64" height="64"><div><strong>BioAtlas</strong><span>D1.3 · Mutation &amp; Gene Editing</span></div></div>
-      <div class="footer-credit"><img src="/assets/joyce-ho.gif" alt="Joyce Ho" width="52" height="52"><p>Prepared by Joyce Ho for the Biology-JH collection.</p></div>
+      <div class="footer-credit"><img src="/assets/joyce-ho.gif" alt="Joyce Ho" width="52" height="52"><p>Created by Ms. Joyce Ho</p></div>
       <div class="footer-links"><a href="https://github.com/biology-JH/D1.3-Mutation" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="/assets/SOURCES.md" target="_blank" rel="noopener noreferrer">Sources &amp; credits ↗</a></div>
     </div>
     <p class="footer-note">Content based on Andrew Allott, <em>Biology Study Guide</em>, 3rd ed. (Oxford University Press, 2023), pp. 50–54, and the IB Biology Guide (first assessment 2025). Images are credited in captions and in <a href="/assets/SOURCES.md">SOURCES.md</a>.</p>

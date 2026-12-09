@@ -235,28 +235,28 @@ export const crisprSteps = [
     n: '01',
     title: 'Load the guide',
     short: 'gRNA binds Cas9',
-    text: 'A guide RNA binds Cas9. Its spacer is complementary to the target DNA.',
+    text: 'A guide RNA binds Cas9. Its 5′ spacer is 17–20 bases long and complementary to the target DNA; the repeat region binds the enzyme.',
     focus: 'load'
   },
   {
     n: '02',
     title: 'Search the genome',
     short: 'Cas9 separates the strands',
-    text: 'Cas9 separates the DNA strands and searches for a sequence that matches the spacer.',
+    text: 'Cas9 separates the DNA strands and moves along the DNA, testing sequences for a match to the spacer.',
     focus: 'search'
   },
   {
     n: '03',
     title: 'Recognise the target',
     short: 'Spacer base-pairs with target',
-    text: 'The target is recognised by complementary base pairing between the spacer and the DNA.',
+    text: 'The target is recognised by complementary base pairing between the spacer and one DNA strand. Cas9 is now positioned over the correct site.',
     focus: 'target'
   },
   {
     n: '04',
     title: 'Nick one strand',
     short: 'A single-strand cut',
-    text: 'The modified Cas9 nicks one DNA strand, creating a 3′ end and a 5′ end.',
+    text: 'The modified Cas9 nicks one DNA strand only, creating a 3′ end and a 5′ end at the target.',
     focus: 'nick'
   },
   {
@@ -270,21 +270,21 @@ export const crisprSteps = [
     n: '06',
     title: 'Write the new DNA',
     short: 'Reverse transcriptase extends',
-    text: 'Reverse transcriptase adds DNA nucleotides using the template sequence in the gRNA.',
+    text: 'Reverse transcriptase adds DNA nucleotides to the 3′ end, using the template sequence in the gRNA to write the desired sequence.',
     focus: 'extend'
   },
   {
     n: '07',
     title: 'Displace the old strand',
     short: 'A single-stranded flap forms',
-    text: 'The new sequence displaces the original strand, which becomes a single-stranded flap.',
+    text: 'The gRNA detaches and the DNA strands re-pair. The new sequence displaces the original strand, which becomes a single-stranded flap.',
     focus: 'flap'
   },
   {
     n: '08',
     title: 'Remove and repair',
     short: 'The edit is installed',
-    text: 'The flap is removed and DNA repair enzymes correct any mispairing. The edit is complete.',
+    text: 'The flap is removed, and DNA repair enzymes correct any mispairing. The desired edit remains in the DNA.',
     focus: 'repair'
   }
 ];

@@ -18,7 +18,8 @@
 | `sickle-cells.png` | Kep17 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sickle_Cell_Anaemia_red_blood_cells_in_blood_vessels.png |
 | `leptin-mouse.jpg` | Bigplankton / Sunholm (English Wikipedia) | Public domain | https://commons.wikimedia.org/wiki/File:Fatmouse.jpg |
 | `cancer-dna.jpg` | Korinna | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Fluorescence_microscopy_of_the_DNA_of_the_oral_cancer_cells.jpg |
-| `crispr-hi.jpg` | Elena I Leonova | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:CRISPR_Cas9_technology.jpg |
+| `crispr-hi.jpg` | Elena I Leonova | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:CRISPR_Cas9_technology.jpg (cropped to remove the embedded title and PDB label) |
+| `tomatoes.jpg` | Amtsga | CC0 | https://commons.wikimedia.org/wiki/File:Ripe_tomatoes.JPG (illustrative image for the Sicilian Rouge High GABA tomato case) |
 | `nucleosome.png` | Richard Wheeler (Zephyris) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nucleosome_structure.png |
 | `uv-dimer.svg` | BioAtlas (original diagram) | Original work | Based on the study guide's description of UV-induced thymine dimers |
 | `histone-h4-conservation.svg` | BioAtlas (original diagram) | Original work | Sequences from UniProt P62805 (human), P62806 (mouse), P62803 (cow), P62788 (pea) |
@@ -47,6 +48,6 @@ The figure displays residues 55–84.
 
 ## Notes on figures
 
-- The PP13 example uses the 35-base alignment printed in the study guide. The human and chimpanzee sequences are identical in this excerpt; the rhesus sequence differs at a few positions, which is why the page says “almost identical” rather than “identical.”
+- The PP13 example follows the alignment printed in the study guide. The human and chimpanzee sequences are identical in the displayed exon 9 excerpt; the rhesus sequence differs at two positions, which is why the page says “almost identical” rather than “identical.”
 - The DNA helix hero image is a space-filling model of a DNA double helix (public domain).
 - The nucleosome diagram shows DNA wrapping around a histone octamer; the histone H4 alignment uses residues 55–84 to keep the conserved region legible.
