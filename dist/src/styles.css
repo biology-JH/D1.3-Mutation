@@ -739,6 +739,15 @@ html:not(.header-collapsed) .header-scrim { opacity: 1; pointer-events: auto; }
 .mutagen-card h3 { margin: 6px 0; font-size: 1rem; line-height: 1.35; }
 .mutagen-card p { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.45; }
 
+/* A wide, readable UV diagram with the cards balancing the copy above it. */
+.module-uv { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: start; }
+.module-uv .module-copy { max-width: none; }
+.module-uv .module-aside { display: flex; flex-direction: column; gap: 18px; padding-top: 66px; }
+.module-uv .module-aside .mutagen-grid { margin-top: 0; }
+.module-uv .module-aside .micro-note { margin-top: 0; }
+.module-uv .module-figure-wide { grid-column: 1 / -1; width: 100%; max-width: 1180px; margin: 12px auto 0; }
+.module-uv .module-figure-wide img { width: 100%; }
+
 /* Replica plating */
 .replica-panel { padding: 20px; border: 1px solid var(--line); border-radius: 24px; background: var(--white); box-shadow: var(--shadow); }
 .plate-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
@@ -1226,6 +1235,8 @@ figcaption {
   .module-section { padding: 52px 0; }
   .module { grid-template-columns: 1fr; gap: 22px; }
   .module .module-figure { order: -1; }
+  .module-uv .module-aside { padding-top: 0; }
+  .module-uv .module-figure-wide { order: 0; margin-top: 0; }
   .module-copy { max-width: none; }
   .why-grid { grid-template-columns: 1fr; }
   .why-card { min-height: 0; }
