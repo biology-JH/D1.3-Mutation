@@ -1,4 +1,4 @@
-import { objectives, glossary, flashcards, quiz, crisprSteps, somaticScenarios, videos } from './data.js';
+import { glossary, flashcards, quiz, crisprSteps, somaticScenarios, videos } from './data.js';
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
@@ -9,17 +9,38 @@ const esc = (value = '') => String(value)
   .replaceAll('"', '&quot;')
   .replaceAll("'", '&#039;');
 
-/* ---------- Objectives ---------- */
-const objectiveGrid = $('#objective-grid');
-if (objectiveGrid) {
-  objectiveGrid.innerHTML = objectives.map((objective) => `
-    <article class="objective-card">
-      <div class="objective-card-top"><strong>${esc(objective.id)}</strong><span class="level-badge ${objective.level.toLowerCase()}">${esc(objective.level)}</span></div>
-      <h3>${esc(objective.title)}</h3>
-      <p>${esc(objective.text)}</p>
-      <span class="obj-key">${esc(objective.keyTerms)}</span>
-    </article>`).join('');
+/* ---------- Part tabs ---------- */
+const partTabs = $$('.part-tab');
+const partPanels = $$('.part-panel');
+const partTabBar = $('.part-tabs');
+function activatePart(id, options = {}) {
+  const { scroll = true, updateHash = true } = options;
+  partTabs.forEach((tab) => {
+    const active = tab.dataset.tab === id;
+    tab.classList.toggle('is-active', active);
+    tab.setAttribute('aria-selected', String(active));
+    tab.tabIndex = active ? 0 : -1;
+  });
+  partPanels.forEach((panel) => {
+    const active = panel.id === id;
+    panel.classList.toggle('is-active', active);
+    panel.hidden = !active;
+  });
+  if (updateHash) history.replaceState(null, '', `#${id}`);
+  if (scroll && partTabBar) {
+    const headerOffset = ($('.site-header')?.offsetHeight || 0) + 16;
+    window.scrollTo({ top: partTabBar.getBoundingClientRect().top + window.scrollY - headerOffset, behavior: 'smooth' });
+  }
 }
+partTabs.forEach((tab) => tab.addEventListener('click', () => {
+  activatePart(tab.dataset.tab);
+  $('#module-nav')?.classList.remove('is-open');
+  $('#module-nav-toggle')?.setAttribute('aria-expanded', 'false');
+}));
+$$('[data-tab-jump]').forEach((trigger) => trigger.addEventListener('click', () => activatePart(trigger.dataset.tabJump)));
+const hash = window.location.hash;
+const initialPart = hash.startsWith('#part-2') || ['#hl', '#module-8', '#module-9', '#module-10', '#plenary', '#quiz', '#videos', '#ethics'].some((prefix) => hash.startsWith(prefix)) ? 'part-2' : 'part-1';
+activatePart(initialPart, { scroll: false, updateHash: false });
 
 /* ---------- Theme ---------- */
 const themeToggle = $('#theme-toggle');
@@ -86,8 +107,8 @@ $$('.starter-option').forEach((option) => {
     const feedback = $('#starter-feedback');
     if (feedback) {
       feedback.textContent = correct
-        ? 'Correct. A missense substitution changes one codon and one amino acid. The new amino acid’s chemical properties can alter folding, solubility and function.'
-        : 'Not quite. This is a single-base substitution, not a frameshift. It does not change every downstream codon, and a new allele is not automatically beneficial.';
+        ? 'Correct — a missense substitution changes one amino acid. That can alter folding, solubility and function.'
+        : 'Not quite — this is a substitution, not a frameshift. Only one codon is affected.';
       feedback.dataset.result = correct ? 'correct' : 'wrong';
     }
   });
@@ -138,6 +159,8 @@ const quizHost = $('#quiz-list');
 const quizScore = $('#quiz-score');
 const quizSummary = $('#quiz-summary');
 const scoreLive = $('#score-live');
+const quizTotal = $('#quiz-total');
+if (quizTotal) quizTotal.textContent = String(quiz.length);
 const answered = new Map();
 function updateQuizScore() {
   const correct = Array.from(answered.values()).filter(Boolean).length;

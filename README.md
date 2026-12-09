@@ -2,13 +2,16 @@
 
 **Live lesson:** https://d13-mutation.vercel.app/
 
-An interactive, single-page IB Biology 2025 lesson for **Theme D · D1.3 Mutation and Gene Editing**, covering study guide pages 50–54 (PDF pages 58–62). The design follows the BioAtlas visual language of the Cladistics lesson, with a new structure and content built specifically for D1.3.
+An image-led IB Biology 2025 lesson for **Theme D · D1.3 Mutation and Gene Editing**, based on the study guide's printed pages 50–54 (PDF pages 58–62). The page follows the BioAtlas visual language of the Cladistics lesson but uses its own content and structure.
 
 ## What is inside
 
-The lesson opens with a starter and a What/Why/How overview, then works through every syllabus point with a clear **SL** or **HL** badge. SL modules cover the molecular basis of mutation, base substitutions, insertions and deletions, reading frames, mutagens, randomness, inheritance and cancer. HL modules cover gene knockout, CRISPR–Cas9 and conserved gene sequences, including the PP13 and histone H4 examples. Each module combines diagrams, exam-style checks and short explanations.
+The lesson is split into two tabs so that the reading load stays light:
 
-A 20-term glossary gives each key term in English with a Traditional Chinese definition. The plenary closes with twelve flashcards, an eleven-question exam check, command-term guidance and an exit ticket. Two videos are embedded: Amoeba Sisters on mutations (SL) and TED-Ed on CRISPR (HL).
+- **Part 1 — SL core (D1.3.1–D1.3.7):** starter, What/Why/How, seven short modules on mutation types, substitutions, reading frames, mutagens, randomness, germline versus somatic inheritance and cancer, plus a collapsible 17-term bilingual glossary.
+- **Part 2 — HL extension + plenary (D1.3.8–D1.3.10):** gene knockout, the eight-stage CRISPR–Cas9 stepper, conserved sequences, a Nature of Science ethics discussion, two videos, and a plenary with eight flashcards, eight exam-style checks and an exit ticket.
+
+Every reading paragraph is at least **22px** on desktop and mobile. Small type is reserved for labels, badges and image credits. Key terms appear in English with Traditional Chinese translations, and every module is clearly marked **SL** or **HL**.
 
 ## Run locally
 
@@ -23,17 +26,17 @@ The local server prints a URL, normally `http://localhost:4173/`. There are no r
 
 | Path | Purpose |
 |---|---|
-| `index.html` | Lesson content and page structure |
-| `src/data.js` | Objectives, glossary, flashcards, quiz and scenario data |
-| `src/main.js` | Navigation, theme toggle and all interactive activities |
-| `src/styles.css` | Visual system, responsive layout and dark theme |
-| `assets/figures/` | Local images and original SVG diagrams |
+| `index.html` | Two-tab lesson content and page structure |
+| `src/data.js` | Glossary, flashcards, quiz, CRISPR steps, somatic scenarios and video data |
+| `src/main.js` | Part tabs, hash routing, progress, and all interactive activities |
+| `src/styles.css` | 22px editorial visual system, large figures and responsive layout |
+| `assets/figures/` | Local images, video thumbnails and original SVG diagrams |
 | `assets/SOURCES.md` | Image credits, sequence data and video sources |
 | `tools/make_figures.py` | Generator for the original SVG diagrams |
-| `dist/` | Production build committed for static hosting |
+| `dist/` | Production build for static hosting |
 
 ## Credits
 
-Content is based on Andrew Allott's *Biology Study Guide* (3rd edition, Oxford University Press, 2023) and the IB Biology Guide (first assessment 2025). Image credits and licences are listed in [`assets/SOURCES.md`](assets/SOURCES.md) and in the page footer. The original diagrams are released with the project; third-party images retain their stated licences.
+Content is based on Andrew Allott's *Biology Study Guide* (3rd edition, Oxford University Press, 2023) and the IB Biology Guide (first assessment 2025). Image credits and licences are listed in [`assets/SOURCES.md`](assets/SOURCES.md) and beside the relevant figures. The original diagrams are released with the project; third-party images retain their stated licences.
 
 Prepared by Joyce Ho for the Biology-JH collection.
