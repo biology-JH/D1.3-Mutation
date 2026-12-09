@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="h4Title h4Desc">
+<title id="h4Title">Histone H4 conservation across species</title>
+<desc id="h4Desc">Alignment of histone H4 residues 55 to 84 from human, mouse, cow and pea. Human, mouse and cow are identical. Pea differs at two positions, V61I and K78R.</desc>
+<defs><linearGradient id="h4Bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c2f28"/><stop offset="1" stop-color="#09241e"/></linearGradient></defs>
+<rect width="1100" height="430" rx="24" fill="url(#h4Bg)"/>
+<text x="40" y="44" font-family="DM Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#9ed8b5" text-anchor="start" letter-spacing="2.2">HISTONE H4  ·  RESIDUES 55–84</text>
+<text x="40" y="78" font-family="Georgia, serif" font-size="27" font-weight="500" fill="#edf5ec" text-anchor="start">What evolution refuses to change.</text>
+<text x="40" y="102" font-family="DM Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#a9beb1" text-anchor="start">The same 30-amino-acid window in four eukaryotes. Identical residues are highlighted.</text>
+<rect x="846" y="28" width="13" height="13" rx="3" fill="rgba(255,255,255,.08)" stroke="#476552"/>
+<text x="866" y="39" font-family="DM Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#d5e4d9" text-anchor="start">identical</text>
+<rect x="946" y="28" width="13" height="13" rx="3" fill="rgba(231,111,81,.3)" stroke="#e76f51"/>
+<text x="966" y="39" font-family="DM Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#d5e4d9" text-anchor="start">changed</text>
+<rect x="359" y="118" width="32" height="196" rx="5" fill="rgba(231,111,81,.10)"/>
+<text x="375.0" y="112" font-family="DM Mono, monospace" font-size="9.5" font-weight="500" fill="#ffc0ac" text-anchor="middle">V61I</text>
+<rect x="852" y="118" width="32" height="196" rx="5" fill="rgba(231,111,81,.10)"/>
+<text x="868.0" y="112" font-family="DM Mono, monospace" font-size="9.5" font-weight="500" fill="#ffc0ac" text-anchor="middle">K78R</text>
+<text x="40" y="147" font-family="DM Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#d7ee7f" text-anchor="start">Human</text>
+<text x="40" y="161" font-family="DM Mono, monospace" font-size="9" font-weight="400" fill="#7f978a" text-anchor="start">H4</text>
+<rect x="188" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="201.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="217" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="230.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">R</text>
+<rect x="246" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="259.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">G</text>
+<rect x="275" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="288.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="304" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="317.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">L</text>
+<rect x="333" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="346.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">K</text>
+<rect x="362" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="375.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="391" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="404.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">F</text>
+<rect x="420" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="433.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">L</text>
+<rect x="449" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="462.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">E</text>
+<rect x="478" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="491.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">N</text>
+<rect x="507" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="520.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="536" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="549.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">I</text>
+<rect x="565" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="578.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">R</text>
+<rect x="594" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="607.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">D</text>
+<rect x="623" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="636.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">A</text>
+<rect x="652" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="665.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="681" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="694.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="710" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="723.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">Y</text>
+<rect x="739" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="752.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="768" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="781.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">E</text>
+<rect x="797" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="810.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">H</text>
+<rect x="826" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="839.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">A</text>
+<rect x="855" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="868.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">K</text>
+<rect x="884" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="897.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">R</text>
+<rect x="913" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="926.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">K</text>
+<rect x="942" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="955.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="971" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="984.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="1000" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="1013.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="1029" y="126" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="1042.0" y="146" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">A</text>
+<text x="40" y="195" font-family="DM Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#d5e4d9" text-anchor="start">Mouse</text>
+<text x="40" y="209" font-family="DM Mono, monospace" font-size="9" font-weight="400" fill="#7f978a" text-anchor="start">H4</text>
+<rect x="188" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="201.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="217" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="230.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">R</text>
+<rect x="246" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="259.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">G</text>
+<rect x="275" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="288.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="304" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="317.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">L</text>
+<rect x="333" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="346.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">K</text>
+<rect x="362" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="375.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="391" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="404.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">F</text>
+<rect x="420" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="433.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">L</text>
+<rect x="449" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="462.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">E</text>
+<rect x="478" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="491.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">N</text>
+<rect x="507" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="520.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="536" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="549.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">I</text>
+<rect x="565" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="578.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">R</text>
+<rect x="594" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="607.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">D</text>
+<rect x="623" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="636.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">A</text>
+<rect x="652" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="665.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="681" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="694.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="710" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="723.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">Y</text>
+<rect x="739" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="752.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="768" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="781.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">E</text>
+<rect x="797" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="810.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">H</text>
+<rect x="826" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="839.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">A</text>
+<rect x="855" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="868.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">K</text>
+<rect x="884" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="897.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">R</text>
+<rect x="913" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="926.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">K</text>
+<rect x="942" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="955.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="971" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="984.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="1000" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="1013.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="1029" y="174" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="1042.0" y="194" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">A</text>
+<text x="40" y="243" font-family="DM Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#d5e4d9" text-anchor="start">Cow</text>
+<text x="40" y="257" font-family="DM Mono, monospace" font-size="9" font-weight="400" fill="#7f978a" text-anchor="start">H4</text>
+<rect x="188" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="201.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="217" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="230.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">R</text>
+<rect x="246" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="259.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">G</text>
+<rect x="275" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="288.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="304" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="317.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">L</text>
+<rect x="333" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="346.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">K</text>
+<rect x="362" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="375.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="391" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="404.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">F</text>
+<rect x="420" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="433.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">L</text>
+<rect x="449" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="462.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">E</text>
+<rect x="478" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="491.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">N</text>
+<rect x="507" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="520.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="536" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="549.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">I</text>
+<rect x="565" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="578.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">R</text>
+<rect x="594" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="607.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">D</text>
+<rect x="623" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="636.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">A</text>
+<rect x="652" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="665.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="681" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="694.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="710" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="723.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">Y</text>
+<rect x="739" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="752.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="768" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="781.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">E</text>
+<rect x="797" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="810.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">H</text>
+<rect x="826" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="839.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">A</text>
+<rect x="855" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="868.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">K</text>
+<rect x="884" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="897.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">R</text>
+<rect x="913" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="926.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">K</text>
+<rect x="942" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="955.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="971" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="984.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="1000" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="1013.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="1029" y="222" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="1042.0" y="242" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">A</text>
+<text x="40" y="291" font-family="DM Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#d5e4d9" text-anchor="start">Pea</text>
+<text x="40" y="305" font-family="DM Mono, monospace" font-size="9" font-weight="400" fill="#7f978a" text-anchor="start">H4</text>
+<rect x="188" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="201.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="217" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="230.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">R</text>
+<rect x="246" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="259.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">G</text>
+<rect x="275" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="288.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="304" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="317.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">L</text>
+<rect x="333" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="346.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">K</text>
+<rect x="362" y="270" width="26" height="30" rx="4" fill="rgba(231,111,81,.32)" stroke="#e76f51"/>
+<text x="375.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#ffe1d7" text-anchor="middle">I</text>
+<rect x="391" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="404.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">F</text>
+<rect x="420" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="433.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">L</text>
+<rect x="449" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="462.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">E</text>
+<rect x="478" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="491.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">N</text>
+<rect x="507" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="520.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="536" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="549.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">I</text>
+<rect x="565" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="578.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">R</text>
+<rect x="594" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="607.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">D</text>
+<rect x="623" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="636.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">A</text>
+<rect x="652" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="665.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="681" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="694.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="710" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="723.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">Y</text>
+<rect x="739" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="752.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="768" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="781.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">E</text>
+<rect x="797" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="810.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">H</text>
+<rect x="826" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="839.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">A</text>
+<rect x="855" y="270" width="26" height="30" rx="4" fill="rgba(231,111,81,.32)" stroke="#e76f51"/>
+<text x="868.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#ffe1d7" text-anchor="middle">R</text>
+<rect x="884" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="897.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">R</text>
+<rect x="913" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="926.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">K</text>
+<rect x="942" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="955.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="971" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="984.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">V</text>
+<rect x="1000" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="1013.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">T</text>
+<rect x="1029" y="270" width="26" height="30" rx="4" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.13)"/>
+<text x="1042.0" y="290" font-family="DM Mono, monospace" font-size="13" font-weight="500" fill="#d5e4d9" text-anchor="middle">A</text>
+<line x1="40" y1="330" x2="1060" y2="330" stroke="rgba(255,255,255,.12)"/>
+<text x="40" y="358" font-family="DM Sans, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#9ed8b5" text-anchor="start" letter-spacing="2">IDENTITY TO HUMAN</text>
+<text x="40" y="382" font-family="DM Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#d5e4d9" text-anchor="start">Mouse</text>
+<rect x="40" y="392" width="170" height="7" rx="4" fill="rgba(255,255,255,.08)"/>
+<rect x="40" y="392" width="170.0" height="7" rx="4" fill="#d7ee7f"/>
+<text x="220" y="399" font-family="DM Mono, monospace" font-size="12" font-weight="500" fill="#d7ee7f" text-anchor="start">100%</text>
+<text x="290" y="382" font-family="DM Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#d5e4d9" text-anchor="start">Cow</text>
+<rect x="290" y="392" width="170" height="7" rx="4" fill="rgba(255,255,255,.08)"/>
+<rect x="290" y="392" width="170.0" height="7" rx="4" fill="#d7ee7f"/>
+<text x="470" y="399" font-family="DM Mono, monospace" font-size="12" font-weight="500" fill="#d7ee7f" text-anchor="start">100%</text>
+<text x="540" y="382" font-family="DM Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#d5e4d9" text-anchor="start">Pea</text>
+<rect x="540" y="392" width="170" height="7" rx="4" fill="rgba(255,255,255,.08)"/>
+<rect x="540" y="392" width="166.6" height="7" rx="4" fill="#e76f51"/>
+<text x="720" y="399" font-family="DM Mono, monospace" font-size="12" font-weight="500" fill="#ffc0ac" text-anchor="start">98%</text>
+<text x="790" y="382" font-family="DM Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#ffc0ac" text-anchor="start">2 substitutions in 103 amino acids</text>
+<text x="790" y="399" font-family="DM Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#9db1a4" text-anchor="start">= 98% identity between human and pea H4</text>
+</svg>

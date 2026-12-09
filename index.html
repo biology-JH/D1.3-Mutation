@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c2f28">
+  <meta name="description" content="Interactive IB Biology 2025 D1.3 lesson on mutation and gene editing: substitutions, indels, mutagens, germline and somatic mutations, gene knockout, CRISPR-Cas9 and conserved sequences.">
+  <title>BioAtlas | D1.3 Mutation &amp; Gene Editing — SL + HL</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to learning modules</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="BioAtlas home">
+        <img src="/assets/helix-mark.svg" alt="" class="brand-mark" width="64" height="64">
+        <span class="brand-copy"><strong>BioAtlas</strong><small>MUTATION · GENE EDITING</small></span>
+      </a>
+      <button id="module-nav-toggle" class="module-nav-toggle" type="button" aria-controls="module-nav" aria-expanded="false" aria-label="Show learning modules">
+        <span class="module-nav-toggle-label">Modules</span><span class="module-nav-toggle-icon" aria-hidden="true">⌄</span>
+      </button>
+      <a class="exam-shortcut" href="#plenary" aria-label="Jump to the plenary exam check" title="Plenary · 11 questions">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5h10a2 2 0 0 1 2 2v14H5v-14a2 2 0 0 1 2-2Z"/><path d="M9 3h6v4H9zM8.5 12h7M8.5 16h5"/></svg><span class="exam-shortcut-label">Exam check</span>
+      </a>
+      <div class="header-progress" aria-live="polite"><span class="eyebrow">EXAM CHECK</span><strong id="score-live">0 / 11</strong><span id="quiz-progress-label">questions correct</span></div>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle dark colour theme"><span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">Theme</span></button>
+    </div>
+    <nav id="module-nav" class="module-nav" aria-label="Learning modules">
+      <a href="#starter"><span>00</span> Starter</a>
+      <a href="#module-1"><span>01</span> <b class="nav-level sl">SL</b> Mutation basics</a>
+      <a href="#module-2"><span>02</span> <b class="nav-level sl">SL</b> Substitutions</a>
+      <a href="#module-3"><span>03</span> <b class="nav-level sl">SL</b> Reading frame</a>
+      <a href="#module-4"><span>04</span> <b class="nav-level sl">SL</b> Mutagens</a>
+      <a href="#module-5"><span>05</span> <b class="nav-level sl">SL</b> Inheritance</a>
+      <a href="#module-6"><span>06</span> <b class="nav-level hl">HL</b> Knockout</a>
+      <a href="#module-7"><span>07</span> <b class="nav-level hl">HL</b> CRISPR-Cas9</a>
+      <a href="#module-8"><span>08</span> <b class="nav-level hl">HL</b> Conservation</a>
+      <a href="#plenary"><span>09</span> Plenary</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"><img src="/assets/figures/hero-dna.jpg" alt="" width="3000" height="2250"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="eyebrow light-eyebrow"><span class="pulse-dot"></span> IB BIOLOGY 2025 · THEME D · D1.3</div>
+          <h1 id="hero-title">One base.<br><em>A different story.</em></h1>
+          <p class="hero-lede">From a single swapped letter to a protein that folds wrongly — or a gene rewritten with CRISPR. Explore how mutations arise, how they are inherited, and how scientists edit DNA.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#starter">Start the lesson <span aria-hidden="true">↘</span></a>
+            <a class="button button-ghost" href="#module-6">Jump to HL <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-meta">D1.3.1–D1.3.10 · SL core + HL extension · 2 videos · 11 exam checks</p>
+        </div>
+        <aside class="hero-card" aria-label="Sickle cell missense mutation example">
+          <span class="hero-card-kicker">MISSENSE · SICKLE CELL</span>
+          <div class="hero-codon"><span>GAG</span><b aria-hidden="true">→</b><span class="mut">GTG</span></div>
+          <div class="hero-aa"><span>Glu</span><b aria-hidden="true">→</b><span class="mut">Val</span></div>
+          <p>One base substitution. One changed amino acid. A haemoglobin protein that can polymerise.</p>
+          <span class="hero-card-foot">β-globin · codon 6</span>
+        </aside>
+      </div>
+      <div class="hero-footer"><span>SL CORE · D1.3.1–D1.3.7</span><span>HL EXTENSION · D1.3.8–D1.3.10 <b>↗</b></span></div>
+    </section>
+
+    <div class="page-shell">
+      <aside class="study-rail" aria-label="Learning progress">
+        <div class="rail-card">
+          <span class="rail-kicker">STUDY ROUTE</span>
+          <p>Nine stops from one base to a precise edit.</p>
+          <div class="rail-progress"><span id="module-progress-fill"></span></div>
+          <small id="module-progress-label">0 of 9 modules explored</small>
+          <a href="#plenary" class="rail-link">Jump to plenary <span>↗</span></a>
+        </div>
+        <div class="rail-legend">
+          <span class="rail-kicker">LEVEL KEY</span>
+          <div><span class="level-badge sl">SL</span><span>Standard Level — also assessed in HL</span></div>
+          <div><span class="level-badge hl">HL</span><span>Higher Level only</span></div>
+          <div><span class="level-badge nos">NOS</span><span>Nature of Science</span></div>
+        </div>
+        <div class="rail-note"><span class="note-icon" aria-hidden="true">✳</span><span>Use the sequence. Then explain what it can—and cannot—show.</span></div>
+      </aside>
+
+      <div class="content-column">
+        <section class="intro-strip" aria-label="Core question">
+          <div class="intro-mark">D1</div>
+          <div><span class="eyebrow">THE BIG QUESTION</span><h2>How can one base change a protein — or a species?</h2></div>
+          <p>Follow the path from DNA to mRNA to protein, then zoom out to populations, inheritance and gene editing.</p>
+        </section>
+
+        <section class="level-key" aria-label="Which parts are SL and which are HL">
+          <article class="level-card sl-card"><span class="level-badge sl">SL</span><h3>Standard Level</h3><p><strong>D1.3.1–D1.3.7.</strong> Mutation types and consequences, mutagens, randomness, germline versus somatic cells, and genetic variation. These are also assessed at HL.</p></article>
+          <article class="level-card hl-card"><span class="level-badge hl">HL</span><h3>Higher Level only</h3><p><strong>D1.3.8–D1.3.10.</strong> Gene knockout, CRISPR-Cas9 gene editing, and conserved gene sequences. These sections are labelled <strong>HL</strong> throughout.</p></article>
+          <article class="level-card nos-card"><span class="level-badge nos">NOS</span><h3>Nature of Science</h3><p>Ethics of gene editing, commercial genetic tests, and the evaluation of evidence. Discussion points appear in both the SL and HL sections.</p></article>
+        </section>
+
+        <section class="warm-up" id="starter" aria-labelledby="warmup-title">
+          <div class="starter-head">
+            <div><span class="eyebrow">STARTER · 3-MINUTE DIAGNOSTIC</span><h2 id="warmup-title">One letter, one diagnosis?</h2></div>
+            <span class="level-badge sl">SL</span>
+          </div>
+          <p class="starter-scenario">In the β-globin gene, the sixth codon changes from <strong>GAG</strong> to <strong>GTG</strong>. The sixth amino acid changes from glutamic acid to valine. Which explanation best links the base change to the effect on the protein?</p>
+          <div class="starter-options" role="group" aria-label="Choose the strongest explanation">
+            <button type="button" class="starter-option" data-starter-answer="false">The mutation changes every codon after the sixth, so the whole protein is different.</button>
+            <button type="button" class="starter-option" data-starter-answer="true">The substitution changes one codon, and the new amino acid has different chemical properties that can alter folding and function.</button>
+            <button type="button" class="starter-option" data-starter-answer="false">The mutation must be beneficial because it creates a new allele.</button>
+          </div>
+          <p id="starter-feedback" class="starter-feedback" aria-live="polite">Choose an answer to reveal the chain of reasoning.</p>
+          <p class="micro-note">This is a missense substitution. A frameshift would change the reading frame; a new allele is not automatically beneficial.</p>
+        </section>
+
+        <section class="learning-objectives" aria-labelledby="objectives-title">
+          <div class="section-topline"><span class="eyebrow">D1.3.1–D1.3.10 · SYLLABUS MAP</span><span class="source-pill">2025 syllabus</span></div>
+          <h2 id="objectives-title">Ten objectives. Two levels. One code.</h2>
+          <div id="objective-grid" class="objective-grid"></div>
+        </section>
+
+        <section class="objective-bridge" aria-labelledby="what-why-how-title">
+          <div class="section-topline"><span class="eyebrow">D1.3 · THE LEARNING ROUTE</span><span class="source-pill">What · Why · How</span></div>
+          <h2 id="what-why-how-title">Learning objectives: What · Why · How</h2>
+          <div class="objective-bridge-grid">
+            <article class="objective-bridge-card"><span class="eyebrow">WHAT</span><h3>What you will learn</h3><ul><li>Distinguish substitutions, insertions and deletions.</li><li>Predict silent, missense, nonsense and frameshift effects.</li><li>Explain mutagens, randomness, inheritance and variation.</li><li><strong>HL:</strong> knockout, CRISPR-Cas9 and conserved sequences.</li></ul></article>
+            <article class="objective-bridge-card"><span class="eyebrow">WHY</span><h3>Why it matters</h3><ul><li>Mutation creates the alleles on which natural selection acts.</li><li>It explains genetic disease, cancer and antibiotic resistance.</li><li>Gene editing raises questions of safety, consent and justice.</li></ul></article>
+            <article class="objective-bridge-card"><span class="eyebrow">HOW</span><h3>How you will investigate</h3><ul><li>Translate edited DNA using a codon table.</li><li>Compare reading frames before and after an indel.</li><li>Interpret real alignments and experimental evidence.</li><li>Evaluate CRISPR outcomes and ethical arguments.</li></ul></article>
+          </div>
+        </section>
+
+        <section class="bilingual-glossary" id="bilingual-glossary" aria-labelledby="glossary-title">
+          <div class="card-heading-row"><div><span class="eyebrow">ENGLISH · 繁體中文</span><h2 id="glossary-title">Bilingual key terms</h2></div><span class="pill">20 terms · tap to filter</span></div>
+          <p class="body-copy">Every key term appears in English and Traditional Chinese, with a short definition in both languages. Use the search box to find a term quickly.</p>
+          <div class="glossary-toolbar">
+            <label class="glossary-search-label" for="glossary-search">Filter terms</label>
+            <input id="glossary-search" type="search" placeholder="Type a term, 例如：突變…" autocomplete="off">
+            <span id="glossary-count" class="glossary-count">20 terms</span>
+          </div>
+          <dl id="glossary-list" class="glossary-grid"></dl>
+        </section>
+
+        <section class="module-section" id="module-1" aria-labelledby="m1-title">
+          <div class="section-heading">
+            <div class="section-number">01</div>
+            <div class="section-title">
+              <div class="section-meta"><span class="eyebrow">D1.3.1 · GENE MUTATIONS</span><span class="level-badge sl">SL</span></div>
+              <h2 id="m1-title">Three ways to change a gene</h2>
+              <p>Start with the structural change. The consequence for the protein comes next.</p>
+            </div>
+          </div>
+
+          <div class="definition-banner">
+            <span class="definition-icon" aria-hidden="true">✎</span>
+            <div><span class="eyebrow">CORE DEFINITION</span><p><strong>A gene mutation is a permanent structural change to the DNA of a gene.</strong> Many changes to DNA are possible, but only heritable changes are considered mutations. The base sequence is what is replicated and inherited — so a mutation is a change to that sequence.</p></div>
+            <span class="level-badge sl">SL</span>
+          </div>
+
+          <div class="type-grid">
+            <article class="type-card substitution-card"><span class="type-number">01</span><h3>Substitution</h3><p><strong>One base is replaced by another.</strong> One codon is changed; the reading frame is not.</p><div class="mini-seq"><span>GGC</span><span class="old">ACT</span><span>AGA</span><b>→</b><span>GGC</span><span class="new">AAT</span><span>AGA</span></div><small>C in ACT becomes A.</small></article>
+            <article class="type-card insertion-card"><span class="type-number">02</span><h3>Insertion</h3><p><strong>One or more extra nucleotides are added.</strong> The frame stays only if the number added is a multiple of three.</p><div class="mini-seq"><span>GGC</span><span class="old">ACT</span><span>AGA</span><b>→</b><span>GGC</span><span class="new">AGC</span><span>TAG</span></div><small>An extra G is inserted after C.</small></article>
+            <article class="type-card deletion-card"><span class="type-number">03</span><h3>Deletion</h3><p><strong>One or more nucleotides are removed.</strong> The frame stays only if the number removed is a multiple of three.</p><div class="mini-seq"><span>GGC</span><span class="old">ACT</span><span>AGA</span><b>→</b><span>GGC</span><span class="new">ATA</span><span>GAT</span></div><small>C is deleted from ACT.</small></article>
+          </div>
+
+          <div class="callout-row">
+            <div class="evidence-callout"><span class="callout-icon" aria-hidden="true">⌖</span><span><strong>Where it acts:</strong> a substitution in the non-coding DNA between genes is unlikely to have any effect, so it is usually neutral. Only changes to a gene’s coding sequence can change the amino-acid sequence of a polypeptide.</span></div>
+            <div class="evidence-callout warm"><span class="callout-icon" aria-hidden="true">!</span><span><strong>Heritable, not every DNA change:</strong> a chemical change to a base that is not copied into the next generation is not a heritable mutation in this sense.</span></div>
+          </div>
+
+          <article class="learning-card lab-card" aria-labelledby="lab-title">
+            <div class="card-heading-row">
+              <div><span class="eyebrow">INTERACTIVE · DNA → mRNA → PROTEIN</span><h3 id="lab-title">Mutation lab</h3></div>
+              <span class="level-badge sl">SL</span>
+            </div>
+            <p class="body-copy">Edit a short teaching sequence and watch the reading frame, mRNA and amino-acid chain change. The coding strand is shown 5′ → 3′; mRNA uses U in place of T.</p>
+            <div class="lab-presets" role="group" aria-label="Try a preset mutation">
+              <button type="button" class="lab-preset" data-lab-preset="silent">Silent</button>
+              <button type="button" class="lab-preset" data-lab-preset="missense">Missense</button>
+              <button type="button" class="lab-preset" data-lab-preset="nonsense">Nonsense</button>
+              <button type="button" class="lab-preset" data-lab-preset="frameshift">Frameshift +1</button>
+              <button type="button" class="lab-preset" data-lab-preset="inframe">In-frame −3</button>
+              <button type="button" class="lab-preset lab-preset-reset" data-lab-preset="reset">Reset</button>
+            </div>
+            <div class="lab-controls">
+              <label>Type<select id="lab-type"><option value="substitution">Substitution</option><option value="insertion">Insertion</option><option value="deletion">Deletion</option></select></label>
+              <label>Base position<select id="lab-position"></select></label>
+              <label>New base<select id="lab-base"><option>A</option><option>C</option><option>G</option><option selected>T</option></select></label>
+              <label>Length<select id="lab-length"><option value="1">1 base</option><option value="2">2 bases</option><option value="3">3 bases</option><option value="4">4 bases</option><option value="6">6 bases</option></select></label>
+              <button id="lab-apply" class="button button-primary" type="button">Apply mutation</button>
+            </div>
+            <div class="lab-output">
+              <div class="lab-row"><span class="lab-label">DNA</span><div id="lab-dna" class="seq-line" aria-live="polite"></div><span class="lab-tag">coding strand</span></div>
+              <div class="lab-row"><span class="lab-label">mRNA</span><div id="lab-mrna" class="seq-line" aria-live="polite"></div><span class="lab-tag">transcript</span></div>
+              <div class="lab-row"><span class="lab-label">Protein</span><div id="lab-protein" class="aa-line" aria-live="polite"></div><span class="lab-tag">translation</span></div>
+              <div class="lab-result-row"><div id="lab-class" class="lab-class">Original sequence</div><p id="lab-note" class="lab-note">Choose a preset or build your own mutation.</p></div>
+            </div>
+            <p class="micro-note">Teaching model: the sequence is shortened and the β-globin codon is placed second so the effect is easy to see. Module 02 uses the real β-globin codon 6 example.</p>
+          </article>
+
+          <div class="guide-check">
+            <div><span class="eyebrow">GUIDE CHECK · D1.3.1</span><h3>Can you state it in an exam?</h3></div>
+            <ul><li>Define a gene mutation using the words <em>permanent</em> and <em>base sequence</em>.</li><li>Name the three structural types and say which affects a single base.</li><li>Explain why a change in non-coding DNA between genes is usually neutral.</li></ul>
+          </div>
+        </section>
+
+        <section class="module-section" id="module-2" aria-labelledby="m2-title">
+          <div class="section-heading">
+            <div class="section-number">02</div>
+            <div class="section-title">
+              <div class="section-meta"><span class="eyebrow">D1.3.2 · BASE SUBSTITUTIONS</span><span class="level-badge sl">SL</span></div>
+              <h2 id="m2-title">Same base. Three different endings.</h2>
+              <p>A substitution changes one codon. The genetic code’s redundancy decides whether the protein notices.</p>
+            </div>
+          </div>
+
+          <div class="substitution-grid">
+            <article class="sub-card silent-sub"><div class="sub-top"><span class="sub-label">SILENT · SAME-SENSE</span><span class="level-badge sl">SL</span></div><h3>GAG → GAA</h3><div class="codon-flow"><span class="codon">GAG</span><b>→</b><span class="codon changed">GAA</span></div><p><strong>Glu → Glu.</strong> The amino acid is unchanged because several codons code for the same amino acid. The phenotype is usually unaffected.</p><small>Possible because the genetic code is redundant (degenerate).</small></article>
+            <article class="sub-card missense-sub"><div class="sub-top"><span class="sub-label">MISSENSE</span><span class="level-badge sl">SL</span></div><h3>GAG → GTG</h3><div class="codon-flow"><span class="codon">GAG</span><b>→</b><span class="codon changed">GTG</span></div><p><strong>Glu → Val.</strong> One amino acid is replaced. The effect depends on the amino acid’s properties and its position in the protein.</p><small>The real sickle-cell mutation: β-globin codon 6.</small></article>
+            <article class="sub-card nonsense-sub"><div class="sub-top"><span class="sub-label">NONSENSE</span><span class="level-badge sl">SL</span></div><h3>GAG → TAG</h3><div class="codon-flow"><span class="codon">GAG</span><b>→</b><span class="codon changed">TAG</span></div><p><strong>Glu → Stop.</strong> Translation ends early, so a shortened polypeptide is made. It is unlikely to function properly.</p><small>DNA stop codons: ATT, ATC, ACT; mRNA: UAA, UAG, UGA.</small></article>
+          </div>
+
+          <div class="split-card">
+            <article class="learning-card">
+              <div class="card-heading-row"><div><span class="eyebrow">CONSEQUENCES FOR THE ORGANISM</span><h3>Neutral, deleterious or beneficial?</h3></div><span class="level-badge sl">SL</span></div>
+              <div class="consequence-list">
+                <div><span class="dot neutral"></span><div><strong>Neutral</strong><p>No effect on phenotype. Substitutions between genes are usually neutral.</p></div></div>
+                <div><span class="dot bad"></span><div><strong>Deleterious</strong><p>Causes harm; the most harmful mutations are lethal. Most random changes in a coding sequence fall here.</p></div></div>
+                <div><span class="dot good"></span><div><strong>Beneficial</strong><p>Improves survival or reproduction. These are far rarer than neutral and deleterious mutations.</p></div></div>
+              </div>
+              <p class="micro-note">The same substitution can be neutral in one environment and deleterious in another. “Beneficial” is always relative to the environment.</p>
+            </article>
+            <article class="learning-card snp-card">
+              <div class="card-heading-row"><div><span class="eyebrow">POPULATION GENETICS</span><h3>When does a substitution become a SNP?</h3></div><span class="level-badge sl">SL</span></div>
+              <p class="body-copy">A <strong>single nucleotide polymorphism (SNP)</strong> is a single-base position that varies among individuals and has spread by inheritance until <strong>at least 1% of the population</strong> carries it.</p>
+              <div class="snp-scale"><span>1 individual</span><b>→</b><span>inherited</span><b>→</b><span class="snp-threshold">≥ 1% of population</span><b>→</b><span>SNP</span></div>
+              <p class="body-copy">This only happens if the consequence is neutral or beneficial. A harmful allele is usually kept rare by selection.</p>
+            </article>
+          </div>
+
+          <figure class="lesson-figure wide-figure">
+            <img src="/assets/figures/point-mutations.png" alt="Diagram comparing a substitution in a DNA codon with silent, nonsense and missense outcomes in mRNA and protein" width="1216" height="917" loading="lazy" decoding="async">
+            <figcaption><strong>One codon, three outcomes.</strong> The original codon AAG (lysine) is changed to AAA (still lysine), TAG (stop), AGG (arginine) or ACG (threonine). Image: Jonsta247, Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+          </figure>
+
+          <article class="learning-card case-card sickle-card">
+            <div class="card-heading-row"><div><span class="eyebrow">WORKED EXAMPLE · D1.3.2</span><h3>Sickle cell anaemia: from base to phenotype</h3></div><span class="level-badge sl">SL</span></div>
+            <div class="sickle-layout">
+              <div>
+                <ol class="reason-chain">
+                  <li><span>1</span><p><strong>Base change:</strong> β-globin codon 6 changes from GAG to GTG.</p></li>
+                  <li><span>2</span><p><strong>Codon change:</strong> mRNA GAG becomes GUG.</p></li>
+                  <li><span>3</span><p><strong>Amino-acid change:</strong> glutamic acid (charged, hydrophilic) is replaced by valine (non-polar, hydrophobic).</p></li>
+                  <li><span>4</span><p><strong>Protein change:</strong> at low oxygen, the altered haemoglobin molecules stick together into long fibres.</p></li>
+                  <li><span>5</span><p><strong>Cell and organism:</strong> red blood cells become rigid and sickle-shaped, block capillaries and are destroyed early — causing anaemia.</p></li>
+                </ol>
+                <p class="micro-note">This is a <strong>missense</strong> mutation: one amino acid in a 146-amino-acid chain is different, but the effect on the protein is severe.</p>
+              </div>
+              <figure class="inline-figure"><img src="/assets/figures/sickle-cells.png" alt="Comparison of normal round red blood cells flowing through a vessel with sickle-shaped cells blocking a vessel" width="1370" height="614" loading="lazy" decoding="async"><figcaption>Normal blood flow (left) and sickled cells blocking a vessel (right). Image: Kep17, Wikimedia Commons, CC BY-SA 4.0.</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="video-card" data-video="vl6Vlf2thvI" data-video-title="Mutations (Updated) — Amoeba Sisters">
+            <div class="video-copy"><span class="eyebrow">WATCH · SL</span><h3>Mutations, from gene to chromosome</h3><p>A clear tour of substitution, insertion and deletion, plus why mutations matter for variation. Use it to consolidate D1.3.1–D1.3.3.</p><span class="video-source">Amoeba Sisters · YouTube</span><a class="video-fallback" href="https://www.youtube.com/watch?v=vl6Vlf2thvI" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a></div>
+            <button class="video-play" type="button" aria-label="Play Mutations (Updated) by Amoeba Sisters"><span aria-hidden="true">▶</span><small>Play video</small></button>
+          </article>
+
+          <div class="guide-check">
+            <div><span class="eyebrow">GUIDE CHECK · D1.3.2</span><h3>Can you distinguish them?</h3></div>
+            <ul><li>Give one codon example each of a silent, missense and nonsense substitution.</li><li>Explain why a silent mutation does not change the phenotype.</li><li>Define SNP and state the 1% threshold.</li><li>Explain the full chain from GAG → GTG to sickled red blood cells.</li></ul>
+          </div>
+        </section>
+
+        <section class="module-section" id="module-3" aria-labelledby="m3-title">
+          <div class="section-heading">
+            <div class="section-number">03</div>
+            <div class="section-title">
+              <div class="section-meta"><span class="eyebrow">D1.3.3 · INSERTIONS &amp; DELETIONS</span><span class="level-badge sl">SL</span></div>
+              <h2 id="m3-title">It depends on the frame</h2>
+              <p>Insert or delete a multiple of three bases and you add or remove whole codons. Any other number shifts every codon downstream.</p>
+            </div>
+          </div>
+
+          <div class="frame-rules">
+            <article class="frame-rule good-rule"><span class="rule-tag">MULTIPLE OF 3</span><h3>In-frame</h3><p>3, 6, 9 … nucleotides inserted or deleted → extra or missing whole codons. The amino-acid sequence is unchanged apart from those amino acids.</p><div class="frame-demo"><span class="codon">CTG</span><span class="codon removed">ATG</span><span class="codon">CCT</span><span class="codon">GTA</span><span class="codon">CAC</span><b>−3 →</b><span class="codon">CTG</span><span class="codon">CCT</span><span class="codon">GTA</span><span class="codon">CAC</span></div></article>
+            <article class="frame-rule bad-rule"><span class="rule-tag">NOT A MULTIPLE OF 3</span><h3>Frameshift</h3><p>1, 2, 4, 5 … nucleotides inserted or deleted → every codon from the mutation onwards is read differently. The later amino-acid sequence is radically changed.</p><div class="frame-demo"><span class="codon">CTG</span><span class="codon changed">ATG</span><span class="codon changed">CCT</span><span class="codon changed">GTA</span><span class="codon changed">CAC</span><b>−1 →</b><span class="codon">CTG</span><span class="codon changed">TGC</span><span class="codon changed">CTG</span><span class="codon changed">TAC</span><span class="codon changed">ACC</span></div></article>
+          </div>
+
+          <article class="learning-card frame-explorer-card" aria-labelledby="frame-title">
+            <div class="card-heading-row"><div><span class="eyebrow">INTERACTIVE · READING FRAME</span><h3 id="frame-title">Slide the reading frame</h3></div><span class="level-badge sl">SL</span></div>
+            <p class="body-copy">A short teaching sequence: <span class="mono">CTG ATG CCT GTA CAC</span>. Move the slider to insert or delete bases after the first codon. Watch how the codon grouping changes.</p>
+            <div class="frame-slider-row">
+              <label for="frame-slider">Change the sequence after the first codon</label>
+              <input id="frame-slider" type="range" min="-3" max="3" step="1" value="0">
+              <output id="frame-value" for="frame-slider">0</output>
+            </div>
+            <div class="frame-output">
+              <div class="frame-row"><span class="lab-label">DNA</span><div id="frame-seq" class="seq-line" aria-live="polite"></div></div>
+              <div class="frame-row"><span class="lab-label">Protein</span><div id="frame-protein" class="aa-line" aria-live="polite"></div></div>
+              <div class="frame-status-row"><span id="frame-status" class="lab-class">Original sequence</span><p id="frame-note" class="lab-note">No bases inserted or deleted.</p></div>
+            </div>
+            <div class="frame-key"><span><i class="key-block unchanged"></i> unchanged codon</span><span><i class="key-block changed"></i> changed codon</span><span><i class="key-block deleted"></i> deleted base</span><span><i class="key-block inserted"></i> inserted base</span></div>
+          </article>
+
+          <div class="split-card">
+            <article class="learning-card">
+              <div class="card-heading-row"><div><span class="eyebrow">WHY IT MATTERS</span><h3>Even a small indel can be serious</h3></div><span class="level-badge sl">SL</span></div>
+              <ul class="clean-list">
+                <li><strong>One amino acid matters:</strong> even a single amino acid inserted or deleted can radically change the tertiary structure of a polypeptide.</li>
+                <li><strong>Major indels:</strong> large insertions or deletions usually prevent the polypeptide from functioning properly.</li>
+                <li><strong>Early stop:</strong> a frameshift can introduce a stop codon, producing a truncated polypeptide that almost certainly cannot function.</li>
+                <li><strong>In-frame ≠ harmless:</strong> a deletion of three bases keeps the frame, but removing an amino acid can still disrupt folding. The common CFTR ΔF508 allele removes one phenylalanine and causes cystic fibrosis.</li>
+              </ul>
+            </article>
+            <div class="reading-frame-analogy" role="img" aria-label="A sentence analogy for reading frames: the wild-type message THE OLD MAN AND THE SEA is grouped into triplets. Inserting one letter gives THE XOL DMA NAN DTH ESE A, so every group after the insertion changes. Inserting three letters gives THE XYZ OLD MAN AND THE SEA, preserving the reading frame.">
+              <div class="rfa-head"><span class="eyebrow">READING FRAME · SENTENCE ANALOGY</span><span class="pill">3 letters = 1 codon</span></div>
+              <div class="rfa-row">
+                <div class="rfa-label"><strong>Wild type</strong><span>no insertion</span></div>
+                <div class="rfa-seq"><span class="rfa-codon">THE</span><span class="rfa-codon">OLD</span><span class="rfa-codon">MAN</span><span class="rfa-codon">AND</span><span class="rfa-codon">THE</span><span class="rfa-codon">SEA</span></div>
+                <div class="rfa-read">THE OLD MAN AND THE SEA</div>
+              </div>
+              <div class="rfa-row">
+                <div class="rfa-label"><strong>+1 letter</strong><span>frameshift</span></div>
+                <div class="rfa-seq"><span class="rfa-codon">THE</span><span class="rfa-codon is-shifted"><em class="is-new">X</em>OL</span><span class="rfa-codon is-shifted">DMA</span><span class="rfa-codon is-shifted">NAN</span><span class="rfa-codon is-shifted">DTH</span><span class="rfa-codon is-shifted">ESE</span><span class="rfa-codon is-shifted">A</span></div>
+                <div class="rfa-read">THE XOL DMA NAN DTH ESE A</div>
+              </div>
+              <div class="rfa-row">
+                <div class="rfa-label"><strong>+3 letters</strong><span>in-frame</span></div>
+                <div class="rfa-seq"><span class="rfa-codon">THE</span><span class="rfa-codon is-added">XYZ</span><span class="rfa-codon">OLD</span><span class="rfa-codon">MAN</span><span class="rfa-codon">AND</span><span class="rfa-codon">THE</span><span class="rfa-codon">SEA</span></div>
+                <div class="rfa-read">THE XYZ OLD MAN AND THE SEA</div>
+              </div>
+              <p class="rfa-note"><strong>Same letters. Different grouping.</strong> One extra letter shifts every codon after it; three extra letters add one whole codon and preserve the message.</p>
+            </div>
+          </div>
+
+          <div class="guide-check">
+            <div><span class="eyebrow">GUIDE CHECK · D1.3.3</span><h3>Can you predict the frame?</h3></div>
+            <ul><li>State the rule that decides whether an indel is in-frame or a frameshift.</li><li>Explain why a frameshift usually has a more severe effect than a substitution.</li><li>Explain why a three-base deletion can still cause disease.</li></ul>
+          </div>
+        </section>
+
+        <section class="module-section" id="module-4" aria-labelledby="m4-title">
+          <div class="section-heading">
+            <div class="section-number">04</div>
+            <div class="section-title">
+              <div class="section-meta"><span class="eyebrow">D1.3.4–D1.3.5 · MUTAGENS &amp; RANDOMNESS</span><span class="level-badge sl">SL</span></div>
+              <h2 id="m4-title">Damage happens. Direction does not.</h2>
+              <p>Mutagens raise the mutation rate. They do not aim mutations at the genes an organism “needs”.</p>
+            </div>
+          </div>
+
+          <div class="definition-banner compact">
+            <span class="definition-icon" aria-hidden="true">☢</span>
+            <div><span class="eyebrow">CORE DEFINITION</span><p><strong>Mutagens are agents that increase the frequency of mutation above the natural background level.</strong> Background mutations happen at any time, particularly during DNA replication when errors in base pairing are sometimes made. Because many mutations are harmful and some are lethal, mutagens are dangerous.</p></div>
+            <span class="level-badge sl">SL</span>
+          </div>
+
+          <div class="mutagen-grid">
+            <article class="mutagen-card chemical-card">
+              <div class="mutagen-head"><span class="mutagen-icon" aria-hidden="true">⚗</span><div><span class="eyebrow">CATEGORY 1</span><h3>Chemical mutagens</h3></div></div>
+              <p>Substances that cause chemical changes in DNA, resulting in changes to the base sequence.</p>
+              <ul class="mutagen-list">
+                <li><strong>Nitrosamines</strong><span>in cigarettes and other forms of tobacco</span></li>
+                <li><strong>Mustard gas</strong><span>used in the past as a chemical weapon</span></li>
+                <li><strong>Benzene</strong><span>a solvent widely used in industry</span></li>
+              </ul>
+              <div class="mechanism-chip">Chemical change to a base → wrong base pairing → substitution</div>
+            </article>
+            <article class="mutagen-card radiation-card">
+              <div class="mutagen-head"><span class="mutagen-icon" aria-hidden="true">☀</span><div><span class="eyebrow">CATEGORY 2</span><h3>High-energy radiation</h3></div></div>
+              <p>Breaks bonds in DNA strands, allowing nucleotides and therefore bases to be inserted or deleted. It can also change bases chemically, causing substitutions.</p>
+              <ul class="mutagen-list">
+                <li><strong>X-rays</strong><span>emitted by radioactive elements such as radon</span></li>
+                <li><strong>Beta particles</strong><span>from iodine-131 and caesium-137 released at Chernobyl</span></li>
+                <li><strong>UVB and UVC</strong><span>from sunlight; mostly absorbed by stratospheric ozone</span></li>
+                <li><strong>Gamma rays</strong><span>from radioactive isotopes such as cobalt-60</span></li>
+              </ul>
+              <div class="mechanism-chip">Strand breaks → indels; chemical change → substitutions</div>
+            </article>
+          </div>
+
+          <div class="split-card">
+            <figure class="lesson-figure uv-figure"><img src="/assets/figures/uv-dimer.svg" alt="Before and after diagram of UV light causing two adjacent thymine bases to form a covalent thymine dimer, distorting the DNA helix" width="1000" height="560" loading="lazy" decoding="async"><figcaption><strong>UV damage.</strong> Adjacent thymine bases absorb UV and can bond covalently, forming a thymine dimer. The distortion blocks accurate copying, and repair may introduce an error. Diagram: BioAtlas, based on the study guide description.</figcaption></figure>
+            <article class="learning-card">
+              <div class="card-heading-row"><div><span class="eyebrow">READ THE MECHANISM</span><h3>Why UV is mutagenic</h3></div><span class="level-badge sl">SL</span></div>
+              <ul class="clean-list">
+                <li>UV photons are absorbed by adjacent thymine bases on the same DNA strand.</li>
+                <li>The bases become covalently linked as a <strong>thymine dimer</strong>.</li>
+                <li>The distortion can block replication and transcription; repair may introduce an error.</li>
+                <li>This is why UV exposure increases the risk of skin cancer — especially in cells with many divisions.</li>
+              </ul>
+              <p class="micro-note">The syllabus examples also include ionising radiation that breaks the sugar-phosphate backbone. Both damage types can increase mutation rate.</p>
+            </article>
+          </div>
+
+          <div class="randomness-head">
+            <span class="eyebrow">D1.3.5 · THE KEY IDEA</span>
+            <h3>Random does not mean uniform</h3>
+            <span class="level-badge sl">SL</span>
+          </div>
+          <div class="random-grid">
+            <article class="random-card"><span class="random-number">01</span><h4>No direction</h4><p>Mutations are random changes that can occur in any gene of any cell. No natural mechanism is known for making a specific change to a particular gene to generate a beneficial characteristic.</p><div class="random-chip">No “need” → no targeted mutation</div></article>
+            <article class="random-card"><span class="random-number">02</span><h4>Some changes are more likely</h4><p>Mutations are chemical changes, and some chemical changes occur more readily. C↔T (both one-ring pyrimidines) and A↔G (both two-ring purines) happen more readily than changes that require the number of rings to change.</p><div class="random-chip">C↔T · A↔G more common</div></article>
+            <article class="random-card"><span class="random-number">03</span><h4>Context matters</h4><p>Mutation rates depend on the adjacent bases and on position in the genome. Adenine between guanine and adenine (GAA) mutates less frequently than cytosine between adenine and guanine (ACG).</p><div class="random-chip">GAA &lt; ACG in this example</div></article>
+            <article class="random-card"><span class="random-number">04</span><h4>Coding sequences mutate more</h4><p>Protein-coding sequences have a higher average mutation rate than non-coding sequences, presumably because of differences in how these sequences are used within a cell.</p><div class="random-chip">Coding &gt; non-coding average</div></article>
+          </div>
+
+          <article class="learning-card replica-card" aria-labelledby="replica-title">
+            <div class="card-heading-row"><div><span class="eyebrow">EVIDENCE · LEDERBERG REPLICA PLATING</span><h3 id="replica-title">Were the mutants already there?</h3></div><span class="level-badge sl">SL</span></div>
+            <p class="body-copy">Bacteria were grown on a plate without antibiotic. A velvet pad was pressed onto the colonies and then printed onto plates containing antibiotic. Resistant colonies grew in the <strong>same positions</strong> on every printed plate. This is evidence that resistance mutations existed <em>before</em> exposure to the antibiotic.</p>
+            <div class="replica-stage">
+              <div class="plate-wrap"><span class="plate-label">Original plate · no antibiotic</span><div id="replica-original" class="plate" aria-label="Original agar plate with bacterial colonies"></div></div>
+              <div class="replica-arrow" aria-hidden="true"><span class="replica-arrow-glyph">➜</span><small>velvet replica</small></div>
+              <div class="plate-wrap"><span class="plate-label">Replica plate · antibiotic</span><div id="replica-antibiotic" class="plate" aria-label="Replica plate with antibiotic; resistant colonies appear in the same positions"></div></div>
+            </div>
+            <div class="replica-controls"><button id="replica-btn" class="button button-primary" type="button">Stamp the replica</button><button id="replica-reset" class="button button-outline" type="button">Reset</button><span id="replica-note" class="replica-note" aria-live="polite">Press “Stamp the replica” to transfer the colonies.</span></div>
+            <p class="micro-note">The antibiotic selects resistant cells; it does not create the resistance mutation. Selection acts on variation that already exists.</p>
+          </article>
+
+          <div class="guide-check">
+            <div><span class="eyebrow">GUIDE CHECK · D1.3.4–D1.3.5</span><h3>Can you explain the evidence?</h3></div>
+            <ul><li>Define mutagen and give one chemical and one radiation example.</li><li>Describe two ways radiation can change DNA.</li><li>Explain why “the antibiotic caused the resistance mutation” is incorrect.</li><li>Explain the difference between random mutation and random mating.</li></ul>
+          </div>
+        </section>
+
+        <section class="module-section" id="module-5" aria-labelledby="m5-title">
+          <div class="section-heading">
+            <div class="section-number">05</div>
+            <div class="section-title">
+              <div class="section-meta"><span class="eyebrow">D1.3.6–D1.3.7 · INHERITANCE &amp; VARIATION</span><span class="level-badge sl">SL</span></div>
+              <h2 id="m5-title">One body cell or the next generation?</h2>
+              <p>The same molecular change has very different consequences depending on the cell lineage it occurs in.</p>
+            </div>
+          </div>
+
+          <div class="cell-compare">
+            <article class="cell-card somatic-card">
+              <div class="cell-card-head"><span class="cell-icon" aria-hidden="true">◉</span><div><span class="eyebrow">BODY CELLS</span><h3>Somatic cells</h3></div><span class="level-badge sl">SL</span></div>
+              <p><strong>Body cells that cannot develop into gametes.</strong> Their genes are not inherited by offspring, so the consequences of somatic mutations are limited. Even a lethal mutation will only kill one somatic cell, which can usually be replaced.</p>
+              <div class="cell-tag">Not inherited · passed only by mitosis</div>
+            </article>
+            <article class="cell-card germ-card">
+              <div class="cell-card-head"><span class="cell-icon" aria-hidden="true">✦</span><div><span class="eyebrow">GAMETES OR THEIR PRECURSORS</span><h3>Germ cells</h3></div><span class="level-badge sl">SL</span></div>
+              <p><strong>Gametes or cells that can develop into gametes.</strong> In humans, germ cells are located in the testes and ovaries. If a gene mutates in a germ cell, gametes may carry the mutation and pass it to offspring.</p>
+              <div class="cell-tag">Inherited · present in every cell of the zygote</div>
+            </article>
+          </div>
+
+          <article class="learning-card lineage-card">
+            <div class="card-heading-row"><div><span class="eyebrow">TRACE THE LINEAGE</span><h3>From zygote to gamete — and back</h3></div><span class="level-badge sl">SL</span></div>
+            <div class="lineage-flow" role="img" aria-label="Flow diagram: a zygote divides by mitosis into somatic cells, which are not inherited; germline cells in ovaries and testes undergo meiosis to form gametes, which can fuse to form a zygote.">
+              <div class="lineage-node zygote-node"><span>zygote</span><small>the first cell</small></div>
+              <div class="lineage-split">
+                <div class="lineage-branch somatic-branch"><span class="branch-label">mitosis</span><div class="lineage-node">somatic cells</div><small>body cells · not inherited</small></div>
+                <div class="lineage-branch germ-branch"><span class="branch-label">meiosis</span><div class="lineage-node">germline cells → gametes</div><small>can be inherited</small></div>
+              </div>
+              <div class="lineage-return"><span>gametes fuse</span><b>↘</b><div class="lineage-node small">new zygote</div></div>
+            </div>
+            <p class="body-copy">Initially only the zygote has the mutation, but every cell in a multicellular organism is derived from the zygote by mitosis, so they all carry it. This is what makes gene therapy for a genetic disease so difficult: changing the mutated gene in every cell is a major challenge. In the rare cases when a mutation is beneficial, it is useful that all cells in the body inherit it.</p>
+            <div class="germline-strip"><span class="germline-dot"></span><strong>The germ line</strong> is the continuous chain of cells through which genes are passed from generation to generation.</div>
+          </article>
+
+          <div class="split-card">
+            <article class="learning-card cancer-card">
+              <div class="card-heading-row"><div><span class="eyebrow">SOMATIC MUTATION · CANCER</span><h3>When cell division loses control</h3></div><span class="level-badge sl">SL</span></div>
+              <p class="body-copy">One group of somatic mutations has potentially more serious consequences for an individual: mutations in genes that control the cell cycle. These can cause uncontrolled cell division and tumour formation. If tumours spread invasively, they are <strong>malignant</strong>; cancer is the growth of malignant tumours.</p>
+              <div class="cancer-chain"><span>cell-cycle gene mutation</span><b>→</b><span>uncontrolled division</span><b>→</b><span>tumour</span><b>→</b><span>malignant / invasive</span></div>
+              <p class="micro-note">Cancer usually requires several mutations in the same cell lineage, not one mutation alone.</p>
+            </article>
+            <article class="learning-card variation-card">
+              <div class="card-heading-row"><div><span class="eyebrow">D1.3.7 · WHY MUTATION MATTERS</span><h3>The original source of variation</h3></div><span class="level-badge sl">SL</span></div>
+              <ul class="clean-list">
+                <li>Most mutations are harmful, or at best neutral. Even so, the long-term survival of a species would be threatened if no mutation ever occurred.</li>
+                <li>The environment changes over time and species need to evolve in response.</li>
+                <li>Natural selection — and therefore evolution — can only occur if there is genetic variation in a population.</li>
+                <li><strong>Mutation is the original source of all genetic variation.</strong> New alleles enlarge the gene pool and provide variation on which natural selection can operate.</li>
+                <li>When the environment changes, a few mutations may be beneficial because they make individuals better adapted. For the individual, mutation is usually harmful; for the species, it is vital in the long term.</li>
+              </ul>
+              <div class="variation-chain"><span>mutation</span><b>→</b><span>new allele</span><b>→</b><span>gene pool</span><b>→</b><span>natural selection</span><b>→</b><span>evolution</span></div>
+            </article>
+          </div>
+
+          <article class="learning-card sorter-card" aria-labelledby="sorter-title">
+            <div class="card-heading-row"><div><span class="eyebrow">QUICK CHECK · SORT THE SCENARIO</span><h3 id="sorter-title">Somatic or germline?</h3></div><span class="level-badge sl">SL</span></div>
+            <p class="body-copy">Choose the cell lineage for each mutation. Feedback appears below the scenario.</p>
+            <div id="somatic-list" class="somatic-list"></div>
+            <p id="somatic-feedback" class="somatic-feedback" aria-live="polite">Make a choice to check your reasoning.</p>
+          </article>
+
+          <article class="learning-card nos-card">
+            <div class="card-heading-row"><div><span class="eyebrow">NATURE OF SCIENCE · COMMERCIAL GENETIC TESTS</span><h3>What happens when a mutation result becomes personal?</h3></div><span class="level-badge nos">NOS</span></div>
+            <div class="nos-grid">
+              <div><h4>Benefits</h4><ul class="clean-list"><li>People can investigate ancestry.</li><li>They can screen for alleles that cause genetic diseases.</li><li>Genetic testing can allow future health prospects to be assessed.</li></ul></div>
+              <div><h4>Social consequences</h4><ul class="clean-list"><li>Excessive anxiety in people who find they carry a mutation that might cause disease.</li><li>Life insurance could become very expensive for someone with genes that increase disease risk and shorten life expectancy.</li><li>Results must be explained with clarity and honesty by doctors or scientists.</li></ul></div>
+            </div>
+            <p class="micro-note">Evaluate: who benefits, who is harmed, and what safeguards would make the use of genetic information fair?</p>
+          </article>
+
+          <div class="guide-check">
+            <div><span class="eyebrow">GUIDE CHECK · D1.3.6–D1.3.7</span><h3>Can you separate the lineages?</h3></div>
+            <ul><li>Compare somatic and germ-cell mutations in terms of inheritance and consequences.</li><li>Explain why a somatic mutation in a cell-cycle gene can lead to cancer.</li><li>Explain why mutation, not meiosis, is the original source of new alleles.</li><li>Evaluate one benefit and one risk of commercial genetic testing.</li></ul>
+          </div>
+        </section>
+
+        <section class="module-section hl-section" id="module-6" aria-labelledby="m6-title">
+          <div class="section-heading">
+            <div class="section-number">06</div>
+            <div class="section-title">
+              <div class="section-meta"><span class="eyebrow">D1.3.8 · GENE KNOCKOUT</span><span class="level-badge hl">HL only</span></div>
+              <h2 id="m6-title">Remove the gene. Read the phenotype.</h2>
+              <p>If you do not know what a gene does, disable it and see what changes.</p>
+            </div>
+          </div>
+
+          <div class="hl-banner"><span class="level-badge hl">HL only</span><p><strong>D1.3.8 is additional higher level content.</strong> SL students are not required to learn gene knockout, but it is a useful application of mutation and loss-of-function reasoning.</p></div>
+
+          <div class="definition-banner">
+            <span class="definition-icon" aria-hidden="true">⊘</span>
+            <div><span class="eyebrow">CORE DEFINITION</span><p><strong>Gene knockout is a technique in which an organism is genetically modified so that it has only non-functional versions of one specific gene.</strong> Researchers compare the phenotype of the knockout with a normal (wild-type) organism to deduce the gene’s function.</p></div>
+            <span class="level-badge hl">HL</span>
+          </div>
+
+          <div class="knockout-layout">
+            <article class="learning-card method-steps">
+              <div class="card-heading-row"><div><span class="eyebrow">HOW IT WORKS</span><h3>From gene to function</h3></div><span class="level-badge hl">HL</span></div>
+              <ol class="step-list">
+                <li><span>01</span><div><strong>Choose a gene</strong><p>Select a gene whose function is unknown or being tested.</p></div></li>
+                <li><span>02</span><div><strong>Disable both copies</strong><p>Genetically modify cells so that only non-functional versions of that gene remain.</p></div></li>
+                <li><span>03</span><div><strong>Develop an organism</strong><p>Use the modified cells to produce a knockout individual, such as a mouse.</p></div></li>
+                <li><span>04</span><div><strong>Compare phenotypes</strong><p>Measure structure, physiology or behaviour against wild-type individuals.</p></div></li>
+                <li><span>05</span><div><strong>Infer function</strong><p>Any consistent difference suggests what the gene product normally does.</p></div></li>
+              </ol>
+            </article>
+            <figure class="lesson-figure mouse-figure">
+              <img src="/assets/figures/leptin-mouse.jpg" alt="Two white mice: the mouse on the left is much larger and fatter than the mouse on the right" width="640" height="435" loading="lazy" decoding="async">
+              <figcaption><strong>The leptin knockout mouse.</strong> The mouse on the left has far more fat stores. The non-functional leptin gene showed that leptin has a role in regulating fat deposition or energy metabolism. Image: Wikimedia Commons, public domain.</figcaption>
+            </figure>
+          </div>
+
+          <div class="split-card">
+            <article class="learning-card">
+              <div class="card-heading-row"><div><span class="eyebrow">THE EVIDENCE</span><h3>What the leptin result shows</h3></div><span class="level-badge hl">HL</span></div>
+              <p class="body-copy">A strain of knockout mice was produced with non-functioning versions of the leptin gene. These mice became very obese, showing that leptin has a role in regulating fat deposition or energy metabolism.</p>
+              <div class="leptin-chain"><span>leptin gene disabled</span><b>→</b><span>no functional leptin</span><b>→</b><span>obese phenotype</span><b>→</b><span>leptin regulates fat / energy balance</span></div>
+              <p class="micro-note">The conclusion is about a role, not the whole story. Leptin is one part of a complex appetite and energy-balance system.</p>
+            </article>
+            <article class="learning-card">
+              <div class="card-heading-row"><div><span class="eyebrow">RESEARCH RESOURCE</span><h3>A living library</h3></div><span class="level-badge hl">HL</span></div>
+              <p class="body-copy">Several thousand knockout strains of mice have been developed. These are maintained as a living “library” that is available for research. Gene knockout has also been used as a research technique in several other model organisms.</p>
+              <div class="library-chips"><span>mouse</span><span>yeast</span><span>Arabidopsis</span><span>zebrafish</span><span>Drosophila</span></div>
+              <p class="micro-note">A library lets researchers order a strain with a known gene disabled instead of making every knockout from scratch.</p>
+            </article>
+          </div>
+
+          <article class="learning-card limits-card">
+            <div class="card-heading-row"><div><span class="eyebrow">EVALUATE THE METHOD</span><h3>What a knockout cannot tell you</h3></div><span class="level-badge hl">HL</span></div>
+            <div class="limits-grid">
+              <div><span>!</span><h4>Compensation</h4><p>Other genes may compensate for the missing function. No visible phenotype does not prove the gene has no role.</p></div>
+              <div><span>!</span><h4>Pleiotropy</h4><p>One gene can affect many traits. A complex phenotype may be hard to interpret.</p></div>
+              <div><span>!</span><h4>Development</h4><p>A knockout may change development rather than reveal the gene’s adult function.</p></div>
+              <div><span>!</span><h4>Animal welfare</h4><p>Knockout organisms can experience suffering; research use requires ethical review and justification.</p></div>
+            </div>
+          </article>
+
+          <div class="guide-check">
+            <div><span class="eyebrow">GUIDE CHECK · D1.3.8 · HL</span><h3>Can you explain the logic?</h3></div>
+            <ul><li>Define gene knockout.</li><li>Explain how comparing a knockout with wild type can reveal gene function.</li><li>Outline the leptin knockout example.</li><li>Evaluate one limitation of knockout studies.</li></ul>
+          </div>
+        </section>
+
+        <section class="module-section hl-section" id="module-7" aria-labelledby="m7-title">
+          <div class="section-heading">
+            <div class="section-number">07</div>
+            <div class="section-title">
+              <div class="section-meta"><span class="eyebrow">D1.3.9 · CRISPR-Cas9</span><span class="level-badge hl">HL only</span></div>
+              <h2 id="m7-title">A guide, a cut, a precise edit</h2>
+              <p>CRISPR-Cas9 turns a bacterial defence system into a programmable gene-editing tool.</p>
+            </div>
+          </div>
+
+          <div class="hl-banner"><span class="level-badge hl">HL only</span><p><strong>D1.3.9 is additional higher level content.</strong> You need to know how the guide RNA and Cas9 work together, how the modified system installs a precise edit, and one successful use.</p></div>
+
+          <div class="definition-banner">
+            <span class="definition-icon" aria-hidden="true">✂</span>
+            <div><span class="eyebrow">CORE DEFINITION</span><p><strong>Gene editing is the deliberate insertion, deletion or substitution of bases to generate a desired sequence.</strong> CRISPR-Cas9 is a gene-editing system. Cas9 is an endonuclease enzyme that cuts DNA at a target sequence, finding that sequence using a guide RNA (gRNA).</p></div>
+            <span class="level-badge hl">HL</span>
+          </div>
+
+          <div class="split-card">
+            <article class="learning-card origin-card">
+              <div class="card-heading-row"><div><span class="eyebrow">WHERE IT COMES FROM</span><h3>A bacterial defence system</h3></div><span class="level-badge hl">HL</span></div>
+              <p class="body-copy">Cas9 was discovered in bacteria. In nature, it cuts DNA at a target sequence and is used to destroy viral DNA if it enters the bacterial cell. The guide RNA is made by transcribing a “spacer” and a “repeat” from the bacterial CRISPR array.</p>
+              <div class="origin-grid"><div><strong>Spacer</strong><span>A variable 17–20 base sequence at the 5′ end of the gRNA, complementary to the target.</span></div><div><strong>Repeat</strong><span>Forms other parts of the gRNA, partly double-stranded, creating loops that bind Cas9.</span></div></div>
+            </article>
+            <article class="learning-card editing-card">
+              <div class="card-heading-row"><div><span class="eyebrow">THE EDITING TOOL</span><h3>What makes it programmable?</h3></div><span class="level-badge hl">HL</span></div>
+              <p class="body-copy">Cas9 separates the two DNA strands, searches for the target sequence using the gRNA, and cuts both DNA strands. Changing the spacer sequence changes the target — that is why the system is programmable.</p>
+              <div class="compare-chips"><span>Natural Cas9 · cuts both strands</span><span>Modified Cas9 · nicks one strand + reverse transcriptase</span></div>
+              <p class="micro-note">The syllabus does not require the natural role of CRISPR in prokaryotes, but it helps explain why the tool exists.</p>
+              <figure class="cas9-figure"><img src="/assets/figures/cas9-structure.png" alt="Ribbon model of the Cas9 protein bound to guide RNA and target DNA" width="2920" height="1508" loading="lazy" decoding="async"><figcaption><strong>Structure explains function.</strong> Cas9 wraps around the guide RNA and target DNA; its nuclease domains cut the two DNA strands. Image: Elena I Leonova, Wikimedia Commons, CC BY 4.0.</figcaption></figure>
+            </article>
+          </div>
+
+          <article class="learning-card crispr-card" aria-labelledby="crispr-title">
+            <div class="card-heading-row"><div><span class="eyebrow">INTERACTIVE · THE EDITING CYCLE</span><h3 id="crispr-title">Eight stages of a precise edit</h3></div><span class="level-badge hl">HL</span></div>
+            <div class="crispr-layout">
+              <div class="crispr-steps" role="tablist" aria-label="CRISPR-Cas9 editing stages">
+                <button type="button" class="crispr-step is-active" data-crispr-step="0" role="tab" aria-selected="true"><span>01</span>Load</button>
+                <button type="button" class="crispr-step" data-crispr-step="1" role="tab" aria-selected="false"><span>02</span>Search</button>
+                <button type="button" class="crispr-step" data-crispr-step="2" role="tab" aria-selected="false"><span>03</span>Recognise</button>
+                <button type="button" class="crispr-step" data-crispr-step="3" role="tab" aria-selected="false"><span>04</span>Nick</button>
+                <button type="button" class="crispr-step" data-crispr-step="4" role="tab" aria-selected="false"><span>05</span>Prime</button>
+                <button type="button" class="crispr-step" data-crispr-step="5" role="tab" aria-selected="false"><span>06</span>Extend</button>
+                <button type="button" class="crispr-step" data-crispr-step="6" role="tab" aria-selected="false"><span>07</span>Displace</button>
+                <button type="button" class="crispr-step" data-crispr-step="7" role="tab" aria-selected="false"><span>08</span>Repair</button>
+              </div>
+              <div class="crispr-visual">
+                <svg id="crispr-svg" class="crispr-svg" viewBox="0 0 680 400" role="img" aria-label="Schematic of Cas9, guide RNA and a DNA double helix during gene editing">
+                  <defs>
+                    <linearGradient id="cas9Gradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d8f72"/><stop offset="1" stop-color="#145446"/></linearGradient>
+                    <linearGradient id="dnaGradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fd3b0"/><stop offset="1" stop-color="#d7ee7f"/></linearGradient>
+                  </defs>
+                  <g id="dna" class="crispr-part">
+                    <path class="dna-line" d="M36 270 C 120 236, 190 304, 270 270 S 420 236, 500 270 S 600 304, 648 270"/>
+                    <path class="dna-line" d="M36 318 C 120 284, 190 352, 270 318 S 420 284, 500 318 S 600 352, 648 318"/>
+                    <g class="base-rungs"><path d="M120 259v50M160 254v54M200 255v54M240 262v48M280 267v50M320 267v50M360 264v52M400 260v54M440 260v54M480 265v50M520 269v50M560 273v50"/></g>
+                    <g id="target" class="crispr-part target-box"><rect x="300" y="244" width="118" height="104" rx="12"/><text x="359" y="372">target sequence</text></g>
+                  </g>
+                  <g id="cas9" class="crispr-part">
+                    <path class="cas9-body" d="M224 82c-34 0-62 24-62 56 0 24 14 42 36 52l14 26c6 12 22 14 32 6l20-18h56l22 20c11 10 28 5 32-9l10-30c14-12 22-29 22-47 0-32-28-56-62-56z"/>
+                    <text class="cas9-label" x="290" y="150">Cas9</text>
+                    <text class="cas9-sub" x="290" y="172">endonuclease</text>
+                  </g>
+                  <g id="grna" class="crispr-part">
+                    <path class="grna-line" d="M424 94c-22 0-38 15-38 34 0 12 7 22 18 28v18c0 12 9 21 21 21h8c12 0 21-9 21-21v-14c11-6 18-17 18-29 0-20-17-37-38-37z"/>
+                    <path class="grna-line" d="M414 184v56c0 20-14 34-34 34h-26"/>
+                    <text class="grna-label" x="458" y="112">gRNA</text>
+                    <text class="grna-sub" x="458" y="134">spacer + repeat</text>
+                  </g>
+                  <g id="rt" class="crispr-part">
+                    <circle class="rt-circle" cx="220" cy="238" r="30"/>
+                    <text class="rt-label" x="220" y="234">RT</text>
+                    <text class="rt-sub" x="220" y="251">reverse</text>
+                    <text class="rt-sub" x="220" y="264">transcriptase</text>
+                  </g>
+                  <g id="nick" class="crispr-part">
+                    <path class="nick-mark" d="M344 254l18-18M362 254l-18-18"/>
+                    <text class="nick-label" x="404" y="238">nick</text>
+                  </g>
+                  <g id="flap" class="crispr-part">
+                    <path class="flap-line" d="M386 306c24 0 34 22 58 22 16 0 28-8 34-18"/>
+                    <text class="flap-label" x="470" y="344">displaced flap</text>
+                  </g>
+                  <g id="repair" class="crispr-part">
+                    <path class="repair-mark" d="M520 190l10 10 22-24"/>
+                    <text class="repair-label" x="530" y="230">repair</text>
+                  </g>
+                </svg>
+                <div class="crispr-panel">
+                  <span id="crispr-count" class="crispr-count">01 / 08</span>
+                  <h4 id="crispr-stage">Load the guide</h4>
+                  <p id="crispr-text">A guide RNA binds to the Cas9 enzyme. Its spacer sequence is complementary to the target DNA sequence.</p>
+                  <div class="crispr-nav"><button id="crispr-prev" class="button button-outline" type="button">← Previous</button><button id="crispr-next" class="button button-primary" type="button">Next stage →</button></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <div class="split-card">
+            <article class="learning-card">
+              <div class="card-heading-row"><div><span class="eyebrow">MODIFIED Cas9</span><h3>How the precise edit is installed</h3></div><span class="level-badge hl">HL</span></div>
+              <ul class="clean-list">
+                <li>The modified Cas9 makes a <strong>nick in one DNA strand</strong>, not a double-strand break.</li>
+                <li><strong>Reverse transcriptase</strong> is attached to Cas9. It can make a DNA strand complementary to an RNA template.</li>
+                <li>The gRNA carries a <strong>template sequence</strong> used by reverse transcriptase.</li>
+                <li>The gRNA also has a <strong>primer binding site</strong> with the same base sequence as the DNA adjacent to the target.</li>
+                <li>The old sequence is displaced as a flap, removed, and the new DNA is repaired into place.</li>
+              </ul>
+            </article>
+            <article class="learning-card">
+              <div class="card-heading-row"><div><span class="eyebrow">TWO OUTCOMES</span><h3>Knock out or rewrite</h3></div><span class="level-badge hl">HL</span></div>
+              <div class="outcome-grid">
+                <div class="outcome-card knockout-outcome"><span class="outcome-tag">IMPRECISE REPAIR</span><h4>Gene knockout</h4><p>If the cut is repaired by simple rejoining, a few bases may be inserted or deleted. A frameshift can disable the gene.</p></div>
+                <div class="outcome-card precise-outcome"><span class="outcome-tag">TEMPLATE-DIRECTED</span><h4>Precise edit</h4><p>If a DNA template with the desired sequence is supplied, the cell can copy it into the gap, making a precise change.</p></div>
+              </div>
+            </article>
+          </div>
+
+          <article class="learning-card examples-card">
+            <div class="card-heading-row"><div><span class="eyebrow">SUCCESSFUL USES · D1.3.9</span><h3>From tomatoes to blood stem cells</h3></div><span class="level-badge hl">HL</span></div>
+            <div class="example-grid">
+              <div class="example-card"><span class="example-kicker">CROP PLANT</span><h4>Sicilian Rouge High GABA tomato</h4><p>The first crop plant edited using CRISPR-Cas9 sold for human consumption. The fruits contain four to five times more GABA than previous varieties.</p><p>GABA is a neurotransmitter that is claimed to reduce blood pressure and aid relaxation. The gene for <strong>glutamate decarboxylase</strong> was edited so the enzyme is inactive and GABA accumulates until the ripe tomato is eaten.</p></div>
+              <div class="example-card"><span class="example-kicker">HUMAN THERAPY</span><h4>Sickle cell disease</h4><p>In 2023, a CRISPR-based treatment was authorised in the UK for sickle cell disease and transfusion-dependent beta-thalassaemia.</p><p>Blood stem cells are removed, edited outside the body to disrupt a switch that normally turns off fetal haemoglobin after birth, and returned to the patient. Fetal haemoglobin carries oxygen and does not form the fibres that cause sickling.</p></div>
+            </div>
+            <p class="micro-note">Somatic editing of a patient’s blood cells affects that individual. Germline editing would affect future generations — an important ethical distinction.</p>
+          </article>
+
+          <article class="video-card" data-video="6tw_JVz_IEc" data-video-title="How CRISPR lets you edit DNA — TED-Ed">
+            <div class="video-copy"><span class="eyebrow">WATCH · HL</span><h3>How CRISPR lets you edit DNA</h3><p>See how the guide RNA and Cas9 work together, and what happens after the cut. A visual companion to the eight-stage cycle above.</p><span class="video-source">TED-Ed · Andrea M. Henle · YouTube</span><a class="video-fallback" href="https://www.youtube.com/watch?v=6tw_JVz_IEc" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a></div>
+            <button class="video-play" type="button" aria-label="Play How CRISPR lets you edit DNA by TED-Ed"><span aria-hidden="true">▶</span><small>Play video</small></button>
+          </article>
+
+          <article class="learning-card ethics-card">
+            <div class="card-heading-row"><div><span class="eyebrow">NATURE OF SCIENCE · ETHICS OF GENE EDITING</span><h3>Should we edit the germ line?</h3></div><span class="level-badge nos">NOS</span></div>
+            <p class="body-copy">Development of techniques such as CRISPR raises the question of whether it is morally right or wrong to edit genes. This question should be answered before a new technique is used. Many countries have laws to regulate new techniques; international agreement is needed because harmful consequences could have impacts throughout the world.</p>
+            <div class="ethics-grid">
+              <div><span>01</span><h4>Safety</h4><p>Off-target edits could damage other genes. The long-term effects of an edit may be unknown.</p></div>
+              <div><span>02</span><h4>Slippery slope</h4><p>Will parents demand editing for enhancement if it is developed for curing genetic diseases?</p></div>
+              <div><span>03</span><h4>Informed consent</h4><p>Permission cannot be obtained from those who will inherit an edited germline gene.</p></div>
+              <div><span>04</span><h4>Justice</h4><p>Gene editing is likely to remain costly, so it may only be available to wealthy parents — increasing inequity in health and genetic status.</p></div>
+            </div>
+            <div class="ethics-compare"><div><strong>Somatic editing</strong><span>Affects one individual; consent can be sought.</span></div><div><strong>Germline editing</strong><span>Affects future generations; consent cannot be obtained.</span></div></div>
+            <p class="micro-note">Many countries prohibit germline gene editing but allow research that is not for reproduction. Evaluate the arguments rather than simply listing them.</p>
+          </article>
+
+          <div class="guide-check">
+            <div><span class="eyebrow">GUIDE CHECK · D1.3.9 · HL</span><h3>Can you trace the edit?</h3></div>
+            <ul><li>Define gene editing and explain the roles of gRNA and Cas9.</li><li>Outline the eight stages of the modified CRISPR-Cas9 edit.</li><li>Distinguish knockout repair from a precise template-directed edit.</li><li>Evaluate two ethical concerns about germline editing.</li></ul>
+          </div>
+        </section>
+
+        <section class="module-section hl-section" id="module-8" aria-labelledby="m8-title">
+          <div class="section-heading">
+            <div class="section-number">08</div>
+            <div class="section-title">
+              <div class="section-meta"><span class="eyebrow">D1.3.10 · CONSERVED SEQUENCES</span><span class="level-badge hl">HL only</span></div>
+              <h2 id="m8-title">What evolution refuses to change</h2>
+              <p>When a sequence stays the same across millions of years, something is probably protecting it.</p>
+            </div>
+          </div>
+
+          <div class="hl-banner"><span class="level-badge hl">HL only</span><p><strong>D1.3.10 is additional higher level content.</strong> You need to interpret a sequence alignment, propose hypotheses for conservation, and suggest how to test them.</p></div>
+
+          <div class="definition-banner">
+            <span class="definition-icon" aria-hidden="true">≡</span>
+            <div><span class="eyebrow">CORE DEFINITION</span><p><strong>Conserved sequences are identical or nearly identical across a species or a group of species.</strong> Highly conserved sequences are identical or similar over long periods of evolution, so they may occur across a wider range of species — for example, in all mammals or even all vertebrates.</p></div>
+            <span class="level-badge hl">HL</span>
+          </div>
+
+          <article class="learning-card alignment-card" aria-labelledby="alignment-title">
+            <div class="card-heading-row"><div><span class="eyebrow">REAL DATA · PP13 EXON 9</span><h3 id="alignment-title">Read the alignment</h3></div><span class="level-badge hl">HL</span></div>
+            <p class="body-copy">The guide describes the first 35 bases in exon 9 of the gene for <strong>PP13 (placental protein 13)</strong> in three mammals. PP13 has a role in placenta development. Rhesus monkey and human ancestors diverged about 25 million years ago, yet most bases in the alignment are unchanged.</p>
+            <div class="alignment-wrap">
+              <div class="alignment-ruler" aria-hidden="true"><span></span><span>1</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30</span><span>34</span></div>
+              <div class="alignment-row"><span class="alignment-name">human</span><div class="alignment-bases" aria-label="Human PP13 sequence: C A A T G A C C C A C A G C T G C A G G T G G A T T C T A C A C T, with a gap aligned to an extra adenine in rhesus">C A A T G A C C C A <b class="base-diff">C</b> A G C T G C A G G T G G <b class="base-gap">–</b> A T T C T A C A C T</div></div>
+              <div class="alignment-row"><span class="alignment-name">chimp</span><div class="alignment-bases" aria-label="Chimpanzee PP13 sequence, identical to human">C A A T G A C C C A <b class="base-diff">C</b> A G C T G C A G G T G G <b class="base-gap">–</b> A T T C T A C A C T</div></div>
+              <div class="alignment-row"><span class="alignment-name">rhesus</span><div class="alignment-bases" aria-label="Rhesus monkey PP13 sequence with a guanine substitution and an extra adenine">C A A T G A C C C A <b class="base-diff">G</b> A G C T G C A G G T G G <b class="base-insert">A</b> A T T C T A C A C T</div></div>
+            </div>
+            <p class="alignment-swipe">Swipe to see all 34 bases →</p>
+            <div class="alignment-legend"><span><i class="base-diff"></i> substitution</span><span><i class="base-insert"></i> extra base in rhesus</span><span><i class="base-gap"></i> gap</span><span class="micro-note">The guide’s printed excerpt shows 33 bases of the 35-base region; this alignment adds the gap needed to compare the rhesus insertion.</span></div>
+          </article>
+
+          <div class="hypothesis-grid">
+            <article class="hypothesis-card">
+              <span class="hypothesis-tag">HYPOTHESIS 1</span>
+              <h3>Important function</h3>
+              <p>Mutations that change the sequence are eliminated by natural selection because they prevent the function from being carried out.</p>
+              <ul class="clean-list"><li>Protein-coding genes: a changed polypeptide may fail to function.</li><li>rRNA or tRNA genes: protein synthesis may fail.</li><li>Some conserved sequences are non-coding, but they probably still have functions.</li></ul>
+            </article>
+            <article class="hypothesis-card">
+              <span class="hypothesis-tag">HYPOTHESIS 2</span>
+              <h3>Slower mutation rate</h3>
+              <p>Mutation rates are not identical for every base in the genome. Conserved non-coding elements might lie in regions where the mutation rate is low.</p>
+              <ul class="clean-list"><li>The sequence changes less often in the first place.</li><li>Conservation would then reflect the mutation process, not necessarily selection.</li><li>This is an alternative explanation that needs independent evidence.</li></ul>
+            </article>
+            <article class="hypothesis-card test-card">
+              <span class="hypothesis-tag">HOW TO TEST IT</span>
+              <h3>Compare silent and non-silent changes</h3>
+              <p>If selection is the cause, silent substitutions (which do not change the amino acid) should still accumulate, while amino-acid-changing substitutions stay rare.</p>
+              <p>If a low mutation rate is the cause, both kinds of change should be rare. The ratio of silent to non-silent changes therefore helps distinguish the hypotheses.</p>
+            </article>
+          </div>
+
+          <div class="split-card">
+            <article class="learning-card">
+              <div class="card-heading-row"><div><span class="eyebrow">ANOTHER EXAMPLE</span><h3>Histone H4: almost the same in plants and animals</h3></div><span class="level-badge hl">HL</span></div>
+              <p class="body-copy">Histone proteins package DNA. Histone H4 differs very little between plants and animals — a striking example of a highly conserved protein. Because histones interact with many other molecules, most changes probably disrupt DNA packaging and are removed by selection.</p>
+              <p class="micro-note">Conservation is evidence, not proof, of function. A conserved sequence may be functional, or it may simply mutate slowly.</p>
+            </article>
+            <figure class="lesson-figure histone-figure"><img src="/assets/figures/histone-h4-conservation.svg" alt="Alignment of histone H4 residues 55 to 84 from human, mouse, cow and pea. Human, mouse and cow are identical; pea differs at V61I and K78R." width="1100" height="430" loading="lazy" decoding="async"><figcaption><strong>Histone H4 conservation.</strong> The same 30-amino-acid window in human, mouse, cow and pea. Human, mouse and cow are identical; pea differs at just two positions, giving 98% identity across the full 103-amino-acid protein. Data: UniProt P62805, P62806, P62803 and P62788. Diagram: BioAtlas.</figcaption></figure>
+          </div>
+
+          <div class="guide-check">
+            <div><span class="eyebrow">GUIDE CHECK · D1.3.10 · HL</span><h3>Can you interpret conservation?</h3></div>
+            <ul><li>Define conserved and highly conserved sequences.</li><li>Describe what the PP13 alignment shows.</li><li>Propose two hypotheses for conservation.</li><li>Suggest how silent and non-silent changes could distinguish them.</li></ul>
+          </div>
+        </section>
+
+        <section class="module-section plenary-section" id="plenary" aria-labelledby="plenary-title">
+          <div class="section-heading">
+            <div class="section-number">09</div>
+            <div class="section-title">
+              <div class="section-meta"><span class="eyebrow">PLENARY · RETRIEVE, CONNECT, EVALUATE</span><span class="level-badge both">SL + HL</span></div>
+              <h2 id="plenary-title">Plenary: make it stick</h2>
+              <p>Retrieve the terms, check your reasoning, and leave with one question you can still answer tomorrow.</p>
+            </div>
+          </div>
+
+          <div class="takeaway-grid">
+            <article class="takeaway-card"><span>01</span><h3>Structure first</h3><p>Substitution changes one base; insertion and deletion add or remove one or more nucleotides.</p></article>
+            <article class="takeaway-card"><span>02</span><h3>Frame decides</h3><p>A multiple of three keeps the frame. Anything else changes every codon downstream.</p></article>
+            <article class="takeaway-card"><span>03</span><h3>Context decides</h3><p>The same substitution can be silent, missense or nonsense depending on the codon and the code’s redundancy.</p></article>
+            <article class="takeaway-card"><span>04</span><h3>Random, not directed</h3><p>Mutation creates variation; selection acts on it. The environment does not order the right mutation.</p></article>
+            <article class="takeaway-card"><span>05</span><h3>Lineage decides</h3><p>Germline mutations can be inherited. Somatic mutations affect a body-cell lineage and can contribute to cancer.</p></article>
+            <article class="takeaway-card"><span>06</span><h3>HL: edit with evidence</h3><p>Knockout, CRISPR-Cas9 and conservation all connect a sequence to a function — with limits.</p></article>
+          </div>
+
+          <article class="learning-card flashcard-deck" aria-labelledby="flashcards-title">
+            <div class="card-heading-row"><div><span class="eyebrow">FLASHCARDS · TAP OR PRESS ENTER</span><h3 id="flashcards-title">Bilingual retrieval deck</h3></div><span class="pill">English · 繁體中文</span></div>
+            <div id="flashcard-grid" class="flashcard-grid"></div>
+          </article>
+
+          <article class="learning-card quiz-card" aria-labelledby="quiz-title">
+            <div class="quiz-topline"><div><span class="eyebrow">SELF-MARKING · 11 QUESTIONS · SL + HL</span><h3 id="quiz-title">Exam check</h3></div><span class="quiz-score"><strong id="quiz-score">0</strong><span>correct</span></span></div>
+            <div id="quiz-list" class="quiz-list"></div>
+            <div class="quiz-footer"><button id="reset-quiz" class="button button-outline" type="button">Reset answers</button><span id="quiz-summary" aria-live="polite">Choose an answer to see feedback.</span></div>
+          </article>
+
+          <article class="learning-card command-card">
+            <div class="card-heading-row"><div><span class="eyebrow">COMMAND-TERM WORKSHOP</span><h3>Practise the topic skills</h3></div><span class="pill">Reveal after attempting</span></div>
+            <div class="command-prompts">
+              <details><summary><span class="command-label">Define</span> gene mutation and distinguish it from a change in gene expression.</summary><p>A gene mutation is a permanent structural change to the DNA of a gene, specifically a change to its base sequence. A change in expression (for example, due to the environment) does not alter the base sequence and is not inherited in the same way.</p></details>
+              <details><summary><span class="command-label">Distinguish</span> a silent, missense and nonsense substitution.</summary><p>Silent: the codon changes but the amino acid does not. Missense: the codon changes to one coding for a different amino acid. Nonsense: the codon becomes a stop codon, so translation ends early.</p></details>
+              <details><summary><span class="command-label">Predict</span> the effect of inserting four bases into a coding sequence.</summary><p>Four is not a multiple of three, so the reading frame shifts from the insertion onwards. Every downstream codon is likely to change, and a stop codon may appear early. The polypeptide is likely to be non-functional.</p></details>
+              <details><summary><span class="command-label">Explain</span> why mutation is random but not uniform.</summary><p>No natural mechanism targets a particular gene to produce a beneficial change; mutations arise from random chemical changes and replication errors. However, some base changes (C↔T, A↔G) are more probable, and rates vary with adjacent bases, genome position and sequence use.</p></details>
+              <details><summary><span class="command-label">Discuss</span> whether germline gene editing should be permitted.</summary><p>Weigh safety (off-target edits), consent (future people cannot consent), justice (cost and unequal access), and the slippery slope from therapy to enhancement. A strong answer gives a clear position, evidence and a counterargument.</p></details>
+              <details><summary><span class="command-label">Suggest</span> how to test whether a conserved sequence is functional.</summary><p>Compare the rate of silent and non-silent substitutions. Under purifying selection, silent changes accumulate while amino-acid changes stay rare. Under a low mutation rate, both are rare. Other evidence could include conservation across more species and experimental disruption of the sequence.</p></details>
+            </div>
+          </article>
+
+          <article class="learning-card exit-card">
+            <div class="card-heading-row"><div><span class="eyebrow">EXIT TICKET · ONE MINUTE EACH</span><h3>Leave with these answers</h3></div><span class="level-badge both">SL + HL</span></div>
+            <div class="exit-grid">
+              <div><span class="exit-level sl">SL</span><h4>Explain</h4><p>Why is a frameshift usually more harmful than a substitution?</p><details><summary>Model answer</summary><p>A substitution changes one codon, so only one amino acid may change (or none, if silent). A frameshift changes every codon downstream, altering many amino acids and often creating an early stop codon.</p></details></div>
+              <div><span class="exit-level sl">SL</span><h4>Distinguish</h4><p>Germline versus somatic mutation.</p><details><summary>Model answer</summary><p>Germline mutations occur in gametes or germ cells and can be inherited; they are present in every cell of the offspring. Somatic mutations occur in body cells, affect only that cell lineage, and are not inherited.</p></details></div>
+              <div><span class="exit-level hl">HL</span><h4>Outline</h4><p>How gRNA and Cas9 produce a precise edit.</p><details><summary>Model answer</summary><p>The gRNA’s spacer base-pairs with the target. Cas9 nicks one strand; the 3′ end pairs with the primer binding site on the gRNA. Reverse transcriptase extends DNA using the gRNA template, the old strand is displaced as a flap, and repair enzymes complete the edit.</p></details></div>
+            </div>
+          </article>
+
+          <article class="learning-card sources-card" id="sources">
+            <div class="card-heading-row"><div><span class="eyebrow">SOURCES &amp; IMAGE CREDITS</span><h3>Where the evidence and visuals come from</h3></div><span class="pill">Open in a new tab</span></div>
+            <div class="sources-grid">
+              <div><h4>Content</h4><ul class="clean-list"><li>Andrew Allott, <em>Biology Study Guide</em>, 3rd edition (Oxford, 2023), D1.3, printed pp. 50–54 / PDF pp. 58–62.</li><li>IB Biology Guide (first assessment 2025), D1.3.1–D1.3.10. SL: D1.3.1–D1.3.7; HL: D1.3.8–D1.3.10.</li><li>Nature of Science: ethics of gene editing; commercial genetic tests.</li></ul></div>
+              <div><h4>Images</h4><ul class="clean-list"><li><a href="https://commons.wikimedia.org/wiki/File:DNA_Helix_CPK.jpg" target="_blank" rel="noopener">DNA Helix CPK</a> — Ude, public domain.</li><li><a href="https://commons.wikimedia.org/wiki/File:Point_mutations-en.png" target="_blank" rel="noopener">Point mutations</a> — Jonsta247, CC BY-SA 4.0.</li><li><a href="https://commons.wikimedia.org/wiki/File:Sickle_Cell_Anaemia_red_blood_cells_in_blood_vessels.png" target="_blank" rel="noopener">Sickle cell anaemia</a> — Kep17, CC BY-SA 4.0.</li><li><a href="https://commons.wikimedia.org/wiki/File:Fatmouse.jpg" target="_blank" rel="noopener">Leptin knockout mouse</a> — public domain.</li><li><a href="https://commons.wikimedia.org/wiki/File:CRISPR_CAS9_technology.png" target="_blank" rel="noopener">Cas9 structure</a> — Elena I Leonova, CC BY 4.0.</li><li>UV thymine dimer and histone H4 conservation diagrams — BioAtlas, original. H4 data from UniProt P62805, P62806, P62803 and P62788.</li></ul></div>
+              <div><h4>Videos</h4><ul class="clean-list"><li><a href="https://www.youtube.com/watch?v=vl6Vlf2thvI" target="_blank" rel="noopener">Mutations (Updated)</a> — Amoeba Sisters.</li><li><a href="https://www.youtube.com/watch?v=6tw_JVz_IEc" target="_blank" rel="noopener">How CRISPR lets you edit DNA</a> — TED-Ed, Andrea M. Henle.</li></ul><p class="micro-note">Videos load only after you press play. YouTube may set cookies once loaded.</p></div>
+            </div>
+          </article>
+        </section>
+
+        <footer class="site-footer">
+          <div class="site-footer-creator">
+            <img class="site-footer-creator-gif" src="/assets/joyce-ho.gif" alt="Animated giraffe taking a selfie" width="288" height="288" decoding="async">
+            <strong class="creator-credit">Created by Ms. Joyce Ho</strong>
+          </div>
+          <div><strong>BioAtlas · D1.3</strong><span>Mutation &amp; Gene Editing · IB Biology 2025 · SL + HL</span></div>
+          <p>Interactive lesson · D1.3 Mutation and gene editing · Standard Level core and Higher Level extension.</p>
+        </footer>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

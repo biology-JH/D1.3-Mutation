@@ -1,0 +1,10 @@
+{
+  "name": "bioatlas-d13-mutation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rm -rf dist && mkdir -p dist/assets dist/src && cp index.html dist/ && cp -R src/. dist/src/ && cp -R assets/. dist/assets/ && cp -R public/. dist/",
+    "dev": "node server.mjs"
+  }
+}
