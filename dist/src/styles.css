@@ -1138,8 +1138,8 @@ html:not(.header-collapsed) .header-scrim { opacity: 1; pointer-events: auto; }
 .footer-brand strong { color: var(--white); font-family: var(--serif); font-size: 1.1rem; font-weight: 500; }
 .footer-brand span { font-family: var(--mono); font-size: .56rem; text-transform: uppercase; letter-spacing: .05em; }
 .footer-credit { display: flex; align-items: center; gap: 10px; }
-.footer-credit img { width: 44px; height: 44px; border-radius: 50%; }
-.footer-credit p { margin: 0; font-size: 1rem; line-height: 1.4; }
+.footer-credit img { width: 50px; height: 50px; border-radius: 50%; }
+.footer-credit p { margin: 0; font-size: 24px; font-weight: 700; line-height: 1.4; }
 .footer-links { display: flex; gap: 14px; justify-content: flex-end; }
 .footer-links a { color: var(--lime); font-family: var(--mono); font-size: .62rem; text-transform: uppercase; letter-spacing: .05em; text-decoration: none; }
 /* ---------- Enforce 22px reading copy ---------- */
@@ -1173,7 +1173,6 @@ html:not(.header-collapsed) .header-scrim { opacity: 1; pointer-events: auto; }
 .ethics-grid p,
 .variation-contrast p,
 .step-list p,
-.footer-credit p,
 figcaption {
   font-size: 1rem !important;
 }
