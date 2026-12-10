@@ -1048,7 +1048,9 @@ html:not(.header-collapsed) .header-scrim { opacity: 1; pointer-events: auto; }
   100% { opacity: 0; transform: scale(1.7); transform-origin: center; }
 }
 
-.conservation-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 26px 0; }
+.conservation-grid { display: grid; grid-template-columns: 1fr; gap: 18px; margin: 26px 0; }
+.conservation-nucleosome { width: min(100%, 760px); margin: 0 auto; }
+.conservation-histone { width: 100%; max-width: 1180px; margin: 0 auto; }
 .hypothesis-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .hypothesis-grid > div { padding: 20px; border: 1px solid rgba(255, 255, 255, .16); border-radius: 16px; background: rgba(255, 255, 255, .05); }
 .hypothesis-grid span { font-family: var(--mono); font-size: .58rem; color: var(--lime); letter-spacing: .07em; }
