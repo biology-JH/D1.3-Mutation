@@ -19,6 +19,12 @@
 | `leptin-mouse.jpg` | Bigplankton / Sunholm (English Wikipedia) | Public domain | https://commons.wikimedia.org/wiki/File:Fatmouse.jpg |
 | `cancer-dna.jpg` | Korinna | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Fluorescence_microscopy_of_the_DNA_of_the_oral_cancer_cells.jpg |
 | `crispr-hi.jpg` | Elena I Leonova | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:CRISPR_Cas9_technology.jpg (cropped to remove the embedded title and PDB label) |
+| `flashcards/silent-mutation.png` | Ultrabem | CC0 1.0 | https://commons.wikimedia.org/wiki/File:DNA_mutation.png |
+| `flashcards/missense-mutation.jpg` | U.S. National Library of Medicine | Public domain (U.S. Government work; no known copyright restrictions) | https://commons.wikimedia.org/wiki/File:Missense_Mutation_Example.jpg |
+| `flashcards/frameshift.jpg` | National Human Genome Research Institute (NHGRI) | Public domain under NHGRI copyright policy | https://www.genome.gov/genetics-glossary/Frameshift-Mutation · https://www.genome.gov/about-nhgri/Policies-Guidance/Copyright |
+| `flashcards/germline.png` | Christinelmiller | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Egg_and_Sperm.png |
+| `flashcards/grna-5f9r.jpeg` | RCSB Protein Data Bank; structure authors F. Jiang and J.A. Doudna | CC0 1.0 for PDB data and summary-page molecular images | https://www.rcsb.org/structure/5f9r · https://www.rcsb.org/pages/usage-policy |
+| `flashcards/conserved-sequence.png` | National Center for Biotechnology Information (NCBI), U.S. National Library of Medicine | U.S. Government work; Public Domain | https://www.ncbi.nlm.nih.gov/Structure/cdd/cdd_help.shtml · https://www.ncbi.nlm.nih.gov/home/about/policies/ |
 | `tomatoes.jpg` | Amtsga | CC0 | https://commons.wikimedia.org/wiki/File:Ripe_tomatoes.JPG (illustrative image for the Sicilian Rouge High GABA tomato case) |
 | `nucleosome.png` | Richard Wheeler (Zephyris) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nucleosome_structure.png |
 | `uv-dimer.svg` | BioAtlas (original diagram) | Original work | Based on the study guide's description of UV-induced thymine dimers |

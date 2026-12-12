@@ -108,49 +108,74 @@ export const flashcards = [
     term: 'Gene mutation',
     zh: '基因突變',
     answer: 'A permanent change to a gene’s base sequence.',
-    answerZh: '基因鹼基序列的永久性改變。'
+    answerZh: '基因鹼基序列的永久性改變。',
+    image: '/assets/figures/hero-dna.jpg',
+    imageAlt: 'Molecular model of a DNA double helix',
+    imageFit: 'cover'
   },
   {
     term: 'Silent mutation',
     zh: '同義突變',
     answer: 'A substitution that leaves the amino acid unchanged.',
-    answerZh: '取代後胺基酸仍不變的突變。'
+    answerZh: '取代後胺基酸仍不變的突變。',
+    image: '/assets/figures/flashcards/silent-mutation.png',
+    imageAlt: 'A silent base substitution leaves the amino acid unchanged',
+    imageFit: 'cover',
+    imageFocus: 'bottom'
   },
   {
     term: 'Missense mutation',
     zh: '錯義突變',
     answer: 'A substitution that changes one amino acid.',
-    answerZh: '取代後改變一個胺基酸的突變。'
+    answerZh: '取代後改變一個胺基酸的突變。',
+    image: '/assets/figures/flashcards/missense-mutation.jpg',
+    imageAlt: 'A nucleotide substitution changes one amino acid in a protein',
+    imageFit: 'cover'
   },
   {
     term: 'Frameshift',
     zh: '移碼突變',
     answer: 'An insertion or deletion not in a multiple of three; every later codon changes.',
-    answerZh: '插入或刪除的鹼基數不是三的倍數；之後每個密碼子都改變。'
+    answerZh: '插入或刪除的鹼基數不是三的倍數；之後每個密碼子都改變。',
+    image: '/assets/figures/flashcards/frameshift.jpg',
+    imageAlt: 'Insertion shifts downstream codons and changes the protein',
+    imageFit: 'contain'
   },
   {
     term: 'Germline mutation',
     zh: '生殖系突變',
     answer: 'A mutation in a gamete or germ cell that can be inherited.',
-    answerZh: '配子或生殖細胞中可遺傳的突變。'
+    answerZh: '配子或生殖細胞中可遺傳的突變。',
+    image: '/assets/figures/flashcards/germline.png',
+    imageAlt: 'Sperm beside an ovum, illustrating gametes that can pass mutations to offspring',
+    imageFit: 'contain'
   },
   {
     term: 'Gene knockout',
     zh: '基因剔除',
     answer: 'Disabling one specific gene to see what phenotype appears.',
-    answerZh: '使某一特定基因失去功能，以觀察出現的表型。'
+    answerZh: '使某一特定基因失去功能，以觀察出現的表型。',
+    image: '/assets/figures/leptin-mouse.jpg',
+    imageAlt: 'Leptin-knockout mice with different body masses',
+    imageFit: 'cover'
   },
   {
     term: 'gRNA',
     zh: '導引 RNA',
     answer: 'A guide RNA that binds Cas9 and base-pairs with the target DNA.',
-    answerZh: '與 Cas9 結合並以鹼基配對找到目標 DNA 的導引 RNA。'
+    answerZh: '與 Cas9 結合並以鹼基配對找到目標 DNA 的導引 RNA。',
+    image: '/assets/figures/flashcards/grna-5f9r.jpeg',
+    imageAlt: 'Cas9 protein shown bound to guide RNA and target DNA',
+    imageFit: 'contain'
   },
   {
     term: 'Conserved sequence',
     zh: '保守序列',
     answer: 'A sequence that stays nearly identical across species or over long evolutionary time.',
-    answerZh: '在不同物種間或長期演化中保持幾乎相同的序列。'
+    answerZh: '在不同物種間或長期演化中保持幾乎相同的序列。',
+    image: '/assets/figures/flashcards/conserved-sequence.png',
+    imageAlt: 'Aligned histone sequences showing conserved residues across species',
+    imageFit: 'cover'
   }
 ];
 

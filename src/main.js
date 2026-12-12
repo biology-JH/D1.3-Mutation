@@ -201,7 +201,7 @@ if (flashcardHost) {
   flashcardHost.innerHTML = flashcards.map((card, index) => `
     <article class="flashcard" data-flashcard="${index}">
       <button type="button" class="flashcard-button" aria-pressed="false" aria-label="Reveal definition for ${esc(card.term)} — ${esc(card.zh)}">
-        <span class="flashcard-face flashcard-front"><strong>${esc(card.term)}</strong><span class="flashcard-zh" lang="zh-Hant">${esc(card.zh)}</span><small>Tap or press Enter to reveal</small></span>
+        <span class="flashcard-face flashcard-front"><span class="flashcard-art${card.imageFit === 'cover' ? ' is-cover' : ''}${card.imageFocus === 'bottom' ? ' is-focus-bottom' : ''}"><img src="${esc(card.image)}" alt="${esc(card.imageAlt)}" loading="lazy" decoding="async"></span><strong>${esc(card.term)}</strong><span class="flashcard-zh" lang="zh-Hant">${esc(card.zh)}</span><small>Tap or press Enter to reveal</small></span>
         <span class="flashcard-face flashcard-back"><strong>${esc(card.term)} · <span lang="zh-Hant">${esc(card.zh)}</span></strong><span lang="en">${esc(card.answer)}</span><span class="flashcard-zh" lang="zh-Hant">${esc(card.answerZh)}</span><small>Tap to turn back</small></span>
       </button>
     </article>`).join('');
